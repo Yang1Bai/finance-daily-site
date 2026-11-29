@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T09:38:36.110845+00:00",
+  "updated": "2026-11-29T09:40:38.908837+00:00",
   "source": "Yahoo Finance",
   "quotes": [
     {
@@ -30,7 +30,7 @@
       "name": "DOW",
       "symbol": "^DJI",
       "value": "50,774.94",
-      "change": "+592.04",
+      "change": "+591.99",
       "change_pct": "+1.18%",
       "direction": "up",
       "as_of": "2026-11-27T18:38:45+00:00",
@@ -66,7 +66,7 @@
       "name": "日经225",
       "symbol": "^N225",
       "value": "58,711.11",
-      "change": "+1211.95",
+      "change": "+1211.91",
       "change_pct": "+2.11%",
       "direction": "up",
       "as_of": "2026-11-27T06:45:03+00:00",
@@ -113,11 +113,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "59,486.49",
-      "change": "-379.58",
-      "change_pct": "-0.63%",
+      "value": "58,599.83",
+      "change": "-722.62",
+      "change_pct": "-1.22%",
       "direction": "down",
-      "as_of": "2026-11-28T09:38:29+00:00",
+      "as_of": "2026-11-29T09:40:29+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -125,10 +125,10 @@
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": "104.01",
-      "change": "+0.00",
-      "change_pct": "+0.00%",
-      "direction": "neutral",
+      "value": "104.03",
+      "change": "+0.02",
+      "change_pct": "+0.02%",
+      "direction": "up",
       "as_of": "2026-11-27T21:59:59+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
