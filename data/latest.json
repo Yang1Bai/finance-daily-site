@@ -1,7 +1,7 @@
 {
   "date": "2026年11月29日",
   "content_mode": "public",
-  "fetched_at": "2026-11-29T17:05:38.580050+00:00",
+  "fetched_at": "2026-11-29T19:50:33.885406+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -52,7 +52,7 @@
       "name": "DOW",
       "symbol": "^DJI",
       "value": "50,774.94",
-      "change": "+591.99",
+      "change": "+592.04",
       "change_pct": "+1.18%",
       "direction": "up",
       "as_of": "2026-11-27T18:38:45+00:00",
@@ -100,7 +100,7 @@
       "name": "德国DAX",
       "symbol": "^GDAXI",
       "value": "25,441.24",
-      "change": "+225.72",
+      "change": "+225.74",
       "change_pct": "+0.90%",
       "direction": "up",
       "as_of": "2026-11-27T17:00:00+00:00",
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "60,014.07",
-      "change": "+691.62",
-      "change_pct": "+1.17%",
+      "value": "60,345.26",
+      "change": "+1022.81",
+      "change_pct": "+1.72%",
       "direction": "up",
-      "as_of": "2026-11-29T17:05:34+00:00",
+      "as_of": "2026-11-29T19:50:31+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -159,11 +159,11 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6542",
+      "value": "6.6543",
       "change": "-0.00",
       "change_pct": "-0.07%",
       "direction": "down",
-      "as_of": "2026-11-27T21:59:29+00:00",
+      "as_of": "2026-11-29T19:50:17+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
