@@ -1,7 +1,7 @@
 {
-  "date": "2026年11月29日",
+  "date": "2026年11月30日",
   "content_mode": "public",
-  "fetched_at": "2026-11-29T19:50:33.885406+00:00",
+  "fetched_at": "2026-11-30T15:31:47.687807+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -27,11 +27,11 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": "7,297.49",
-      "change": "+114.71",
-      "change_pct": "+1.60%",
+      "value": "7,311.86",
+      "change": "+14.37",
+      "change_pct": "+0.20%",
       "direction": "up",
-      "as_of": "2026-11-27T18:38:39+00:00",
+      "as_of": "2026-11-30T15:31:49+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -39,11 +39,11 @@
     {
       "name": "NASDAQ",
       "symbol": "^IXIC",
-      "value": "24,129.50",
-      "change": "+543.70",
-      "change_pct": "+2.31%",
+      "value": "24,274.49",
+      "change": "+144.99",
+      "change_pct": "+0.60%",
       "direction": "up",
-      "as_of": "2026-11-27T19:15:59+00:00",
+      "as_of": "2026-11-30T15:31:47+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
@@ -51,11 +51,11 @@
     {
       "name": "DOW",
       "symbol": "^DJI",
-      "value": "50,774.94",
-      "change": "+592.04",
-      "change_pct": "+1.18%",
+      "value": "50,794.36",
+      "change": "+19.42",
+      "change_pct": "+0.04%",
       "direction": "up",
-      "as_of": "2026-11-27T18:38:45+00:00",
+      "as_of": "2026-11-30T15:31:48+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
@@ -63,11 +63,11 @@
     {
       "name": "上证指数",
       "symbol": "000001.SS",
-      "value": "3,606.49",
-      "change": "+129.61",
-      "change_pct": "+3.73%",
+      "value": "3,674.49",
+      "change": "+68.01",
+      "change_pct": "+1.89%",
       "direction": "up",
-      "as_of": "2026-11-27T07:00:29+00:00",
+      "as_of": "2026-11-30T07:00:24+00:00",
       "currency": "CNY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/000001.SS/"
@@ -75,11 +75,11 @@
     {
       "name": "恒生指数",
       "symbol": "^HSI",
-      "value": "22,694.77",
-      "change": "+467.87",
-      "change_pct": "+2.10%",
+      "value": "22,902.43",
+      "change": "+207.66",
+      "change_pct": "+0.92%",
       "direction": "up",
-      "as_of": "2026-11-27T08:09:22+00:00",
+      "as_of": "2026-11-30T08:08:38+00:00",
       "currency": "HKD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EHSI/"
@@ -87,11 +87,11 @@
     {
       "name": "日经225",
       "symbol": "^N225",
-      "value": "58,711.11",
-      "change": "+1211.91",
-      "change_pct": "+2.11%",
+      "value": "60,070.75",
+      "change": "+1359.64",
+      "change_pct": "+2.32%",
       "direction": "up",
-      "as_of": "2026-11-27T06:45:03+00:00",
+      "as_of": "2026-11-30T06:45:03+00:00",
       "currency": "JPY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EN225/"
@@ -99,11 +99,11 @@
     {
       "name": "德国DAX",
       "symbol": "^GDAXI",
-      "value": "25,441.24",
-      "change": "+225.74",
-      "change_pct": "+0.90%",
-      "direction": "up",
-      "as_of": "2026-11-27T17:00:00+00:00",
+      "value": "25,421.87",
+      "change": "-19.37",
+      "change_pct": "-0.08%",
+      "direction": "down",
+      "as_of": "2026-11-30T15:16:46+00:00",
       "currency": "EUR",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGDAXI/"
@@ -111,11 +111,11 @@
     {
       "name": "黄金期货",
       "symbol": "GC=F",
-      "value": "3,668.50",
-      "change": "+103.90",
-      "change_pct": "+2.91%",
-      "direction": "up",
-      "as_of": "2026-11-27T19:44:58+00:00",
+      "value": "3,665.60",
+      "change": "-2.90",
+      "change_pct": "-0.08%",
+      "direction": "down",
+      "as_of": "2026-11-30T15:21:46+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC%3DF/"
@@ -123,11 +123,11 @@
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": "83.08",
-      "change": "-0.60",
-      "change_pct": "-0.72%",
-      "direction": "down",
-      "as_of": "2026-11-27T19:44:59+00:00",
+      "value": "84.16",
+      "change": "+1.08",
+      "change_pct": "+1.30%",
+      "direction": "up",
+      "as_of": "2026-11-30T15:21:45+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "60,345.26",
-      "change": "+1022.81",
-      "change_pct": "+1.72%",
-      "direction": "up",
-      "as_of": "2026-11-29T19:50:31+00:00",
+      "value": "58,410.54",
+      "change": "-1543.12",
+      "change_pct": "-2.57%",
+      "direction": "down",
+      "as_of": "2026-11-30T15:31:34+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -147,11 +147,11 @@
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": "104.03",
-      "change": "+0.02",
-      "change_pct": "+0.02%",
+      "value": "104.42",
+      "change": "+0.41",
+      "change_pct": "+0.39%",
       "direction": "up",
-      "as_of": "2026-11-27T21:59:59+00:00",
+      "as_of": "2026-11-30T15:21:48+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
@@ -159,17 +159,47 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6543",
-      "change": "-0.00",
-      "change_pct": "-0.07%",
-      "direction": "down",
-      "as_of": "2026-11-29T19:50:17+00:00",
+      "value": "6.6542",
+      "change": "+0.00",
+      "change_pct": "+0.00%",
+      "direction": "neutral",
+      "as_of": "2026-11-30T15:31:49+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
     }
   ],
   "news": [
+    {
+      "title": "拉加德出席欧洲议会经济与货币事务委员会听证会",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+      "body": "演讲回顾疫情、供给冲击及人工智能等政策挑战。这里只概述开篇内容，不推断未来利率路径。",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T15:30:00+01:00",
+      "source": "ECB",
+      "tags": [
+        "ECB"
+      ],
+      "importance": "normal",
+      "title_original": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "body_original": "",
+      "editorial_date": "2026-11-30"
+    },
+    {
+      "title": "奇波洛内接受 The Asian Banker 采访",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+      "body": "访谈讨论连接欧洲与印度快速支付系统的潜在效率收益。计划和试点不等于服务已全面上线。",
+      "date": "2026-11-30",
+      "published_at": "2026-11-30T11:00:00+01:00",
+      "source": "ECB",
+      "tags": [
+        "ECB"
+      ],
+      "importance": "normal",
+      "title_original": "Piero Cipollone: Interview with The Asian Banker",
+      "body_original": "",
+      "editorial_date": "2026-11-30"
+    },
     {
       "title": "武伊契奇接受 Kurier 采访",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
@@ -183,7 +213,7 @@
       "importance": "normal",
       "title_original": "Boris Vujčić: Interview with Kurier",
       "body_original": "",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "欧洲央行公布利率决策以外的理事会决定",
@@ -198,7 +228,7 @@
       "importance": "normal",
       "title_original": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "body_original": "",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "欧洲央行发布10月消费者预期调查",
@@ -213,7 +243,7 @@
       "importance": "normal",
       "title_original": "ECB Consumer Expectations Survey results – October 2026",
       "body_original": "",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "欧洲央行发布10月28至29日货币政策会议记录",
@@ -228,7 +258,7 @@
       "importance": "normal",
       "title_original": "Meeting of 28-29 October 2026",
       "body_original": "",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "监管机构公布 2027 年消费信贷与租赁规则金额门槛",
@@ -243,7 +273,7 @@
       "importance": "normal",
       "title_original": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "body_original": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "监管机构调整高价按揭小额贷款估价豁免门槛",
@@ -258,7 +288,7 @@
       "importance": "normal",
       "title_original": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "body_original": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "瑞典与欧洲央行签署加入 T2 的协议",
@@ -273,7 +303,7 @@
       "importance": "normal",
       "title_original": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
       "body_original": "",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "欧洲央行调查：实体场所刷卡略超现金，消费者仍重视选择",
@@ -288,7 +318,7 @@
       "importance": "normal",
       "title_original": "Card payments edge past cash in shops; euro area consumers want both",
       "body_original": "",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "SEC 投资者咨询委员会拟于 12 月 3 日举行线上会议",
@@ -303,7 +333,7 @@
       "importance": "normal",
       "title_original": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
       "body_original": "The Securities and Exchange Commission’s Investor Advisory Committee will hold a virtual public meeting on Dec. 3, at 9:30 a.m. ET to discuss the trading of tokenized securities, bankruptcy, and accounting oversight. The meeting will be webcast…",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "美联储发布 10 月贴现率会议纪要",
@@ -318,7 +348,7 @@
       "importance": "normal",
       "title_original": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "body_original": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     },
     {
       "title": "武伊契奇：从中东欧经验讨论经济韧性",
@@ -333,37 +363,7 @@
       "importance": "normal",
       "title_original": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
       "body_original": "",
-      "editorial_date": "2026-11-29"
-    },
-    {
-      "title": "莱恩：气候变化与货币政策",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
-      "body": "来源标题译文；原始文件无法读取，未核验正文。",
-      "date": "2026-11-23",
-      "published_at": "2026-11-23T15:30:00+01:00",
-      "source": "ECB",
-      "tags": [
-        "ECB"
-      ],
-      "importance": "normal",
-      "title_original": "Philip R. Lane: Climate change and monetary policy",
-      "body_original": "",
-      "editorial_date": "2026-11-29"
-    },
-    {
-      "title": "欧洲央行扩大对 DLT 资产的合格抵押品接受范围",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-      "body": "公告批准接受符合特定要求、在欧盟 DLT 试点制度许可平台发行的可交易资产。资产仍须满足通常的抵押品资格及结算连接要求，不能理解为所有代币化资产都自动合格。",
-      "date": "2026-11-23",
-      "published_at": "2026-11-23T11:00:00+01:00",
-      "source": "ECB",
-      "tags": [
-        "ECB"
-      ],
-      "importance": "normal",
-      "title_original": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-      "body_original": "",
-      "editorial_date": "2026-11-29"
+      "editorial_date": "2026-11-30"
     }
   ],
   "summary": {
@@ -378,7 +378,7 @@
     ]
   },
   "editorial": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "items_applied": 13,
     "editor": "Codex",
     "mode": "source_grounded_chinese"
