@@ -171,172 +171,214 @@
   ],
   "news": [
     {
-      "title": "Piero Cipollone: Interview with The Banker",
+      "title": "奇波洛内接受 The Banker 采访",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-      "body": "",
+      "body": "访谈说明数字欧元内部准备与立法进程是两个不同条件。技术准备推进不等于发行日期已经确定。",
       "date": "2026-12-01",
       "published_at": "2026-12-01T09:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Piero Cipollone: Interview with The Banker",
+      "body_original": "",
+      "editorial_date": "2026-12-01"
     },
     {
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "title": "拉加德出席欧洲议会经济与货币事务委员会听证会",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "body": "",
+      "body": "演讲回顾疫情、供给冲击及人工智能等政策挑战。这里只概述开篇内容，不推断未来利率路径。",
       "date": "2026-11-30",
       "published_at": "2026-11-30T15:30:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "body_original": "",
+      "editorial_date": "2026-12-01"
     },
     {
-      "title": "Piero Cipollone: Interview with The Asian Banker",
+      "title": "奇波洛内接受 The Asian Banker 采访",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-      "body": "",
+      "body": "访谈讨论连接欧洲与印度快速支付系统的潜在效率收益。计划和试点不等于服务已全面上线。",
       "date": "2026-11-30",
       "published_at": "2026-11-30T11:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Piero Cipollone: Interview with The Asian Banker",
+      "body_original": "",
+      "editorial_date": "2026-12-01"
     },
     {
-      "title": "Boris Vujčić: Interview with Kurier",
+      "title": "武伊契奇接受 Kurier 采访",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "body": "",
+      "body": "访谈讨论欧元区在危机中的价值与开放经济的韧性，内容属于受访者观点，不构成未来市场表现保证。",
       "date": "2026-11-28",
       "published_at": "2026-11-28T09:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Boris Vujčić: Interview with Kurier",
+      "body_original": "",
+      "editorial_date": "2026-12-01"
     },
     {
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "title": "欧洲央行公布利率决策以外的理事会决定",
       "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "body": "",
+      "body": "公告汇总支付基础设施及合格抵押品等决定，包括瑞典加入 T2 的安排和符合条件的 DLT 资产。具体资格仍受公告要求限制，不代表所有代币化资产均获接受。",
       "date": "2026-11-27",
       "published_at": "2026-11-27T15:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "body_original": "",
+      "editorial_date": "2026-12-01"
     },
     {
-      "title": "ECB Consumer Expectations Survey results – October 2026",
+      "title": "欧洲央行发布10月消费者预期调查",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-      "body": "",
+      "body": "调查显示受访者短期通胀感知及预期上升，较长期预期的变化不同。消费者调查反映样本预期，不等同于未来实际通胀或央行政策承诺。",
       "date": "2026-11-27",
       "published_at": "2026-11-27T10:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "ECB Consumer Expectations Survey results – October 2026",
+      "body_original": "",
+      "editorial_date": "2026-12-01"
     },
     {
-      "title": "Meeting of 28-29 October 2026",
+      "title": "欧洲央行发布10月28至29日货币政策会议记录",
       "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-      "body": "",
+      "body": "会议记录开篇回顾当时能源价格、通胀预期及债务融资的 AI 投资风险，并讨论市场利率定价。内容反映会议时的信息和讨论，不能视为今日新的政策决定或未来利率承诺。",
       "date": "2026-11-26",
       "published_at": "2026-11-26T13:30:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Meeting of 28-29 October 2026",
+      "body_original": "",
+      "editorial_date": "2026-12-01"
     },
     {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "title": "监管机构公布 2027 年消费信贷与租赁规则金额门槛",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "body": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "body": "公告介绍依据 CPI-W 年度调整消费者信贷与租赁的适用门槛，并说明房地产担保贷款及私人教育贷款等例外。这里仅概述公告，不构成对具体交易适用规则的判断。",
       "date": "2026-11-25",
       "published_at": "2026-11-25T20:00:00+00:00",
       "source": "Federal Reserve",
       "tags": [
         "Federal Reserve"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "body_original": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "editorial_date": "2026-12-01"
     },
     {
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "title": "监管机构调整高价按揭小额贷款估价豁免门槛",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "body": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "body": "公告说明 2027 年相关小额贷款豁免门槛将于 1 月 1 日生效，按 CPI-W 调整。是否符合豁免仍取决于具体贷款和规则条件，不能理解为所有按揭无需估价。",
       "date": "2026-11-25",
       "published_at": "2026-11-25T20:00:00+00:00",
       "source": "Federal Reserve",
       "tags": [
         "Federal Reserve"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "body_original": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "editorial_date": "2026-12-01"
     },
     {
-      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
+      "title": "瑞典与欧洲央行签署加入 T2 的协议",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "body": "",
+      "body": "协议支持以瑞典克朗在共享基础设施上结算大额支付，目标迁移时间为 2030 年 2 月。支付仍使用瑞典克朗，这不意味着瑞典加入欧元区。",
       "date": "2026-11-25",
       "published_at": "2026-11-25T18:30:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
+      "body_original": "",
+      "editorial_date": "2026-12-01"
     },
     {
-      "title": "Card payments edge past cash in shops; euro area consumers want both",
+      "title": "欧洲央行调查：实体场所刷卡略超现金，消费者仍重视选择",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-      "body": "",
+      "body": "SPACE 调查报告实体场所卡支付使用率首次略超现金，同时多数受访者仍看重支付方式选择。结果限定于调查范围和方法，不意味着现金已失去作用。",
       "date": "2026-11-25",
       "published_at": "2026-11-25T11:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Card payments edge past cash in shops; euro area consumers want both",
+      "body_original": "",
+      "editorial_date": "2026-12-01"
     },
     {
-      "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
+      "title": "SEC 投资者咨询委员会拟于 12 月 3 日举行线上会议",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
-      "body": "The Securities and Exchange Commission’s Investor Advisory Committee will hold a virtual public meeting on Dec. 3, at 9:30 a.m. ET to discuss the trading of tokenized securities, bankruptcy, and accounting oversight. The meeting will be webcast…",
+      "body": "来源标题译文；原文访问受限，未核验正文。",
       "date": "2026-11-25",
       "published_at": "2026-11-25T09:10:24-05:00",
       "source": "SEC",
       "tags": [
         "SEC"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
+      "body_original": "The Securities and Exchange Commission’s Investor Advisory Committee will hold a virtual public meeting on Dec. 3, at 9:30 a.m. ET to discuss the trading of tokenized securities, bankruptcy, and accounting oversight. The meeting will be webcast…",
+      "editorial_date": "2026-12-01"
     },
     {
-      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "title": "美联储发布 10 月贴现率会议纪要",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-      "body": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "body": "公告确认发布 10 月 19 日和 28 日理事会贴现率会议纪要，并强调贴现率制定流程不同于 FOMC 联邦基金目标区间决策。本文仅核验发布公告，不补写附件中的具体讨论。",
       "date": "2026-11-24",
       "published_at": "2026-11-24T19:00:00+00:00",
       "source": "Federal Reserve",
       "tags": [
         "Federal Reserve"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "body_original": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "editorial_date": "2026-12-01"
     },
     {
-      "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
+      "title": "武伊契奇：从中东欧经验讨论经济韧性",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-      "body": "",
+      "body": "演讲回顾经济一体化对中东欧追赶和风险暴露的双重作用，主张开放与韧性并非对立。内容为政策分析，不是对未来经济或市场表现的保证。",
       "date": "2026-11-24",
       "published_at": "2026-11-24T12:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal"
+      "importance": "normal",
+      "title_original": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
+      "body_original": "",
+      "editorial_date": "2026-12-01"
     }
   ],
   "summary": {
@@ -349,5 +391,11 @@
       "近七日 14 条机构公告",
       "未核验栏目显示暂无更新"
     ]
+  },
+  "editorial": {
+    "date": "2026-12-01",
+    "items_applied": 14,
+    "editor": "Codex",
+    "mode": "source_grounded_chinese"
   }
 }
