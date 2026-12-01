@@ -1,7 +1,7 @@
 {
   "date": "2026年12月1日",
   "content_mode": "public",
-  "fetched_at": "2026-12-01T00:50:42.339181+00:00",
+  "fetched_at": "2026-12-01T10:31:05.840137+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -19,7 +19,7 @@
       "source": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "items": 9
+      "items": 10
     }
   ],
   "missing_quotes": [],
@@ -63,11 +63,11 @@
     {
       "name": "上证指数",
       "symbol": "000001.SS",
-      "value": "3,674.49",
-      "change": "+68.01",
-      "change_pct": "+1.89%",
-      "direction": "up",
-      "as_of": "2026-11-30T07:00:24+00:00",
+      "value": "3,653.22",
+      "change": "-21.27",
+      "change_pct": "-0.58%",
+      "direction": "down",
+      "as_of": "2026-12-01T07:00:24+00:00",
       "currency": "CNY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/000001.SS/"
@@ -75,11 +75,11 @@
     {
       "name": "恒生指数",
       "symbol": "^HSI",
-      "value": "22,902.43",
-      "change": "+207.66",
-      "change_pct": "+0.92%",
-      "direction": "up",
-      "as_of": "2026-11-30T08:08:38+00:00",
+      "value": "22,800.89",
+      "change": "-101.54",
+      "change_pct": "-0.44%",
+      "direction": "down",
+      "as_of": "2026-12-01T08:08:40+00:00",
       "currency": "HKD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EHSI/"
@@ -87,11 +87,11 @@
     {
       "name": "日经225",
       "symbol": "^N225",
-      "value": "59,881.48",
-      "change": "-189.27",
-      "change_pct": "-0.32%",
-      "direction": "down",
-      "as_of": "2026-12-01T00:35:40+00:00",
+      "value": "60,355.85",
+      "change": "+285.10",
+      "change_pct": "+0.47%",
+      "direction": "up",
+      "as_of": "2026-12-01T06:45:03+00:00",
       "currency": "JPY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EN225/"
@@ -99,11 +99,11 @@
     {
       "name": "德国DAX",
       "symbol": "^GDAXI",
-      "value": "25,373.68",
-      "change": "-67.56",
-      "change_pct": "-0.27%",
-      "direction": "down",
-      "as_of": "2026-11-30T17:00:00+00:00",
+      "value": "25,555.19",
+      "change": "+181.51",
+      "change_pct": "+0.72%",
+      "direction": "up",
+      "as_of": "2026-12-01T10:16:05+00:00",
       "currency": "EUR",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGDAXI/"
@@ -111,11 +111,11 @@
     {
       "name": "黄金期货",
       "symbol": "GC=F",
-      "value": "3,632.70",
-      "change": "-33.10",
-      "change_pct": "-0.90%",
-      "direction": "down",
-      "as_of": "2026-12-01T00:40:35+00:00",
+      "value": "3,677.70",
+      "change": "+11.90",
+      "change_pct": "+0.32%",
+      "direction": "up",
+      "as_of": "2026-12-01T10:21:03+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC%3DF/"
@@ -123,11 +123,11 @@
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": "82.52",
-      "change": "+0.12",
-      "change_pct": "+0.15%",
+      "value": "83.77",
+      "change": "+1.37",
+      "change_pct": "+1.66%",
       "direction": "up",
-      "as_of": "2026-12-01T00:40:18+00:00",
+      "as_of": "2026-12-01T10:21:04+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "59,364.45",
-      "change": "-177.56",
-      "change_pct": "-0.30%",
-      "direction": "down",
-      "as_of": "2026-12-01T00:50:36+00:00",
+      "value": "61,032.81",
+      "change": "+1490.80",
+      "change_pct": "+2.50%",
+      "direction": "up",
+      "as_of": "2026-12-01T10:30:29+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -147,11 +147,11 @@
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": "104.42",
-      "change": "+0.03",
-      "change_pct": "+0.03%",
-      "direction": "up",
-      "as_of": "2026-11-30T23:04:53+00:00",
+      "value": "104.14",
+      "change": "-0.25",
+      "change_pct": "-0.24%",
+      "direction": "down",
+      "as_of": "2026-12-01T10:21:04+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
@@ -159,17 +159,29 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6517",
-      "change": "+0.00",
-      "change_pct": "+0.00%",
+      "value": "6.6628",
+      "change": "+0.01",
+      "change_pct": "+0.17%",
       "direction": "up",
-      "as_of": "2026-12-01T00:50:41+00:00",
+      "as_of": "2026-12-01T10:31:04+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
     }
   ],
   "news": [
+    {
+      "title": "Piero Cipollone: Interview with The Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "body": "",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T09:00:00+01:00",
+      "source": "ECB",
+      "tags": [
+        "ECB"
+      ],
+      "importance": "normal"
+    },
     {
       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
@@ -334,7 +346,7 @@
     "context": "价格来自 Yahoo Finance，可能延迟；每个标的显示实际报价时间。公告保留原文，不生成交易建议。",
     "key_points": [
       "已获取 12 个标的",
-      "近七日 13 条机构公告",
+      "近七日 14 条机构公告",
       "未核验栏目显示暂无更新"
     ]
   }
