@@ -1,7 +1,7 @@
 {
   "date": "2026年12月2日",
   "content_mode": "public",
-  "fetched_at": "2026-12-02T09:58:35.077731+00:00",
+  "fetched_at": "2026-12-02T17:19:32.911610+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -13,13 +13,13 @@
       "source": "SEC",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "status": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "source": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "items": 11
+      "items": 12
     }
   ],
   "missing_quotes": [],
@@ -27,11 +27,11 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": "7,404.20",
-      "change": "+59.47",
-      "change_pct": "+0.81%",
-      "direction": "up",
-      "as_of": "2026-12-01T21:50:35+00:00",
+      "value": "7,403.50",
+      "change": "-0.70",
+      "change_pct": "-0.01%",
+      "direction": "down",
+      "as_of": "2026-12-02T17:19:24+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -39,11 +39,11 @@
     {
       "name": "NASDAQ",
       "symbol": "^IXIC",
-      "value": "24,800.05",
-      "change": "+320.84",
-      "change_pct": "+1.31%",
-      "direction": "up",
-      "as_of": "2026-12-01T22:15:59+00:00",
+      "value": "24,653.10",
+      "change": "-146.94",
+      "change_pct": "-0.59%",
+      "direction": "down",
+      "as_of": "2026-12-02T17:19:31+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
@@ -51,11 +51,11 @@
     {
       "name": "DOW",
       "symbol": "^DJI",
-      "value": "50,935.33",
-      "change": "+111.63",
-      "change_pct": "+0.22%",
+      "value": "51,294.98",
+      "change": "+359.65",
+      "change_pct": "+0.71%",
       "direction": "up",
-      "as_of": "2026-12-01T21:50:31+00:00",
+      "as_of": "2026-12-02T17:19:31+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
@@ -99,11 +99,11 @@
     {
       "name": "德国DAX",
       "symbol": "^GDAXI",
-      "value": "25,581.52",
-      "change": "+22.72",
-      "change_pct": "+0.09%",
+      "value": "25,801.24",
+      "change": "+242.44",
+      "change_pct": "+0.95%",
       "direction": "up",
-      "as_of": "2026-12-02T09:43:34+00:00",
+      "as_of": "2026-12-02T17:00:00+00:00",
       "currency": "EUR",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGDAXI/"
@@ -111,11 +111,11 @@
     {
       "name": "黄金期货",
       "symbol": "GC=F",
-      "value": "3,648.60",
-      "change": "+20.90",
-      "change_pct": "+0.58%",
+      "value": "3,668.30",
+      "change": "+40.60",
+      "change_pct": "+1.12%",
       "direction": "up",
-      "as_of": "2026-12-02T09:48:31+00:00",
+      "as_of": "2026-12-02T17:09:24+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC%3DF/"
@@ -123,11 +123,11 @@
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": "87.41",
-      "change": "+1.00",
-      "change_pct": "+1.16%",
+      "value": "86.50",
+      "change": "+0.09",
+      "change_pct": "+0.10%",
       "direction": "up",
-      "as_of": "2026-12-02T09:48:33+00:00",
+      "as_of": "2026-12-02T17:09:30+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "59,646.77",
-      "change": "+14.32",
-      "change_pct": "+0.02%",
-      "direction": "up",
-      "as_of": "2026-12-02T09:58:32+00:00",
+      "value": "59,382.64",
+      "change": "-249.81",
+      "change_pct": "-0.42%",
+      "direction": "down",
+      "as_of": "2026-12-02T17:19:30+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -147,11 +147,11 @@
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": "104.72",
-      "change": "-0.00",
-      "change_pct": "-0.00%",
-      "direction": "down",
-      "as_of": "2026-12-02T09:48:33+00:00",
+      "value": "104.84",
+      "change": "+0.12",
+      "change_pct": "+0.11%",
+      "direction": "up",
+      "as_of": "2026-12-02T17:09:31+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
@@ -159,17 +159,41 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6623",
+      "value": "6.6629",
       "change": "-0.00",
       "change_pct": "-0.02%",
       "direction": "down",
-      "as_of": "2026-12-02T09:58:34+00:00",
+      "as_of": "2026-12-02T17:19:32+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
     }
   ],
   "news": [
+    {
+      "title": "Philip R. Lane: Interview with Die Zeit",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+      "body": "",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T17:00:00+01:00",
+      "source": "ECB",
+      "tags": [
+        "ECB"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+      "body": "",
+      "date": "2026-12-02",
+      "published_at": "2026-12-02T16:00:00+01:00",
+      "source": "ECB",
+      "tags": [
+        "ECB"
+      ],
+      "importance": "normal"
+    },
     {
       "title": "ECB publishes new digital euro progress report",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
@@ -323,30 +347,6 @@
       "source": "Federal Reserve",
       "tags": [
         "Federal Reserve"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "body": "",
-      "date": "2026-11-25",
-      "published_at": "2026-11-25T18:30:00+01:00",
-      "source": "ECB",
-      "tags": [
-        "ECB"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Card payments edge past cash in shops; euro area consumers want both",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-      "body": "",
-      "date": "2026-11-25",
-      "published_at": "2026-11-25T11:00:00+01:00",
-      "source": "ECB",
-      "tags": [
-        "ECB"
       ],
       "importance": "normal"
     }
