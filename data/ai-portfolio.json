@@ -6508,15 +6508,9 @@
           "buy_date": "2026-10-22"
         },
         {
-          "ticker": "JD",
-          "shares": 58,
-          "avg_cost": 29.11,
-          "buy_date": "2026-11-06"
-        },
-        {
           "ticker": "CASH",
           "shares": 1,
-          "avg_cost": 3971.62
+          "avg_cost": 5466.86
         }
       ],
       "history": [
@@ -13610,6 +13604,39 @@
             }
           },
           "trades": [],
+          "note": "规则策略：无强势标的，持币观望"
+        },
+        {
+          "date": "2026-12-02",
+          "portfolio_value": 8868.17,
+          "baseline_value": 10002.16,
+          "cash": 5466.86,
+          "positions": {
+            "AAPL": {
+              "shares": 1,
+              "price": 351.49,
+              "value": 351.49
+            },
+            "TSLA": {
+              "shares": 3,
+              "price": 423.06,
+              "value": 1269.18
+            },
+            "XLF": {
+              "shares": 31,
+              "price": 57.44,
+              "value": 1780.64
+            }
+          },
+          "trades": [
+            {
+              "action": "SELL",
+              "ticker": "JD",
+              "shares": 58,
+              "price": 25.78,
+              "reason": "技术弱势(弱势)"
+            }
+          ],
           "note": "规则策略：无强势标的，持币观望"
         }
       ],
