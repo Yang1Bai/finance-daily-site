@@ -13638,6 +13638,31 @@
             }
           ],
           "note": "规则策略：无强势标的，持币观望"
+        },
+        {
+          "date": "2026-12-03",
+          "portfolio_value": 8843.2,
+          "baseline_value": 9995.4,
+          "cash": 5466.86,
+          "positions": {
+            "AAPL": {
+              "shares": 1,
+              "price": 345.84,
+              "value": 345.84
+            },
+            "TSLA": {
+              "shares": 3,
+              "price": 425.92,
+              "value": 1277.76
+            },
+            "XLF": {
+              "shares": 31,
+              "price": 56.54,
+              "value": 1752.74
+            }
+          },
+          "trades": [],
+          "note": "规则策略：无强势标的，持币观望"
         }
       ],
       "display_name": "规则策略",
