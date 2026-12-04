@@ -1,7 +1,7 @@
 {
-  "date": "2026年12月3日",
+  "date": "2026年12月4日",
   "content_mode": "public",
-  "fetched_at": "2026-12-03T21:24:32.118796+00:00",
+  "fetched_at": "2026-12-04T10:58:21.850140+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -31,7 +31,7 @@
       "change": "+4.72",
       "change_pct": "+0.06%",
       "direction": "up",
-      "as_of": "2026-12-03T21:20:01+00:00",
+      "as_of": "2026-12-03T21:39:21+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -43,7 +43,7 @@
       "change": "+84.01",
       "change_pct": "+0.34%",
       "direction": "up",
-      "as_of": "2026-12-03T21:24:31+00:00",
+      "as_of": "2026-12-03T22:15:59+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
@@ -52,10 +52,10 @@
       "name": "DOW",
       "symbol": "^DJI",
       "value": "51,156.87",
-      "change": "-100.45",
+      "change": "-100.43",
       "change_pct": "-0.20%",
       "direction": "down",
-      "as_of": "2026-12-03T21:20:01+00:00",
+      "as_of": "2026-12-03T21:39:20+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
@@ -63,11 +63,11 @@
     {
       "name": "上证指数",
       "symbol": "000001.SS",
-      "value": "3,664.02",
-      "change": "+10.80",
-      "change_pct": "+0.30%",
-      "direction": "up",
-      "as_of": "2026-12-03T07:00:29+00:00",
+      "value": "3,618.69",
+      "change": "-49.06",
+      "change_pct": "-1.34%",
+      "direction": "down",
+      "as_of": "2026-12-04T07:00:30+00:00",
       "currency": "CNY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/000001.SS/"
@@ -75,11 +75,11 @@
     {
       "name": "恒生指数",
       "symbol": "^HSI",
-      "value": "22,536.62",
-      "change": "-264.28",
-      "change_pct": "-1.16%",
+      "value": "22,272.52",
+      "change": "-390.78",
+      "change_pct": "-1.72%",
       "direction": "down",
-      "as_of": "2026-12-03T08:08:44+00:00",
+      "as_of": "2026-12-04T08:08:34+00:00",
       "currency": "HKD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EHSI/"
@@ -87,11 +87,11 @@
     {
       "name": "日经225",
       "symbol": "^N225",
-      "value": "61,609.90",
-      "change": "+977.17",
-      "change_pct": "+1.61%",
-      "direction": "up",
-      "as_of": "2026-12-03T06:45:03+00:00",
+      "value": "59,944.73",
+      "change": "-1665.17",
+      "change_pct": "-2.70%",
+      "direction": "down",
+      "as_of": "2026-12-04T06:45:03+00:00",
       "currency": "JPY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EN225/"
@@ -99,11 +99,11 @@
     {
       "name": "德国DAX",
       "symbol": "^GDAXI",
-      "value": "25,812.68",
-      "change": "+11.44",
-      "change_pct": "+0.04%",
+      "value": "25,879.21",
+      "change": "+66.53",
+      "change_pct": "+0.26%",
       "direction": "up",
-      "as_of": "2026-12-03T17:00:00+00:00",
+      "as_of": "2026-12-04T10:43:21+00:00",
       "currency": "EUR",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGDAXI/"
@@ -111,11 +111,11 @@
     {
       "name": "黄金期货",
       "symbol": "GC=F",
-      "value": "3,763.20",
-      "change": "+83.70",
-      "change_pct": "+2.27%",
-      "direction": "up",
-      "as_of": "2026-12-03T21:14:29+00:00",
+      "value": "3,667.70",
+      "change": "-103.20",
+      "change_pct": "-2.74%",
+      "direction": "down",
+      "as_of": "2026-12-04T10:48:02+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC%3DF/"
@@ -123,11 +123,11 @@
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": "84.28",
-      "change": "-2.71",
-      "change_pct": "-3.12%",
+      "value": "82.65",
+      "change": "-1.71",
+      "change_pct": "-2.03%",
       "direction": "down",
-      "as_of": "2026-12-03T21:14:09+00:00",
+      "as_of": "2026-12-04T10:48:16+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "54,333.83",
-      "change": "-4534.46",
-      "change_pct": "-7.70%",
+      "value": "51,143.98",
+      "change": "-1617.34",
+      "change_pct": "-3.07%",
       "direction": "down",
-      "as_of": "2026-12-03T21:24:31+00:00",
+      "as_of": "2026-12-04T10:58:19+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -147,11 +147,11 @@
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": "105.05",
-      "change": "+0.22",
-      "change_pct": "+0.21%",
+      "value": "105.27",
+      "change": "+0.23",
+      "change_pct": "+0.22%",
       "direction": "up",
-      "as_of": "2026-12-03T21:14:31+00:00",
+      "as_of": "2026-12-04T10:48:19+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
@@ -159,11 +159,11 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6598",
-      "change": "-0.00",
-      "change_pct": "-0.02%",
-      "direction": "down",
-      "as_of": "2026-12-03T21:24:24+00:00",
+      "value": "6.6714",
+      "change": "+0.01",
+      "change_pct": "+0.17%",
+      "direction": "up",
+      "as_of": "2026-12-04T10:58:20+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
@@ -171,214 +171,172 @@
   ],
   "news": [
     {
-      "title": "欧洲央行讨论不确定环境下的宏观审慎缓冲",
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "body": "",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T09:15:00+01:00",
+      "source": "ECB",
+      "tags": [
+        "ECB"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-      "body": "Vujčić 的演讲强调，单个银行稳健并不足以防范系统风险，需要建立和维持适当的宏观审慎缓冲，并结合资本及借款人层面的措施。",
+      "body": "",
       "date": "2026-12-02",
       "published_at": "2026-12-02T18:30:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal",
-      "title_original": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-      "body_original": "",
-      "editorial_date": "2026-12-03"
+      "importance": "normal"
     },
     {
-      "title": "Lane 访谈谈能源冲击与通胀前景",
+      "title": "Philip R. Lane: Interview with Die Zeit",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-      "body": "Lane 将当前通胀压力主要归因于能源，并讨论向非能源价格的间接传导。他对通胀回落的判断取决于地缘局势、能源供应和冬季需求，属于条件性预期。",
+      "body": "",
       "date": "2026-12-02",
       "published_at": "2026-12-02T17:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal",
-      "title_original": "Philip R. Lane: Interview with Die Zeit",
-      "body_original": "",
-      "editorial_date": "2026-12-03"
+      "importance": "normal"
     },
     {
-      "title": "Lane 比较 2026 年与 2019 年欧元收益率曲线",
+      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-      "body": "演讲对比低通胀与利率下限时期的政策组合，以及当前供给冲击环境下的利率和资产负债表影响，强调长期收益率还受到国内货币政策之外的因素驱动。",
+      "body": "",
       "date": "2026-12-02",
       "published_at": "2026-12-02T16:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal",
-      "title_original": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-      "body_original": "",
-      "editorial_date": "2026-12-03"
+      "importance": "normal"
     },
     {
-      "title": "美国 SEC 发布投资顾问代理投票责任指引",
+      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
-      "body": "仅翻译来源标题；原始网页正文未能访问，未核验正文，暂不概括具体要求。",
+      "body": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
       "date": "2026-12-02",
       "published_at": "2026-12-02T13:15:00-05:00",
       "source": "SEC",
       "tags": [
         "SEC"
       ],
-      "importance": "normal",
-      "title_original": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
-      "body_original": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
-      "editorial_date": "2026-12-03"
+      "importance": "normal"
     },
     {
-      "title": "欧洲央行发布数字欧元项目进展报告",
+      "title": "ECB publishes new digital euro progress report",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-      "body": "报告介绍服务平台、连接服务和开放技术标准等准备工作。相关进展旨在提高潜在发行的准备度，及时完成立法仍是重要前提，不能据此认定已经发行。",
+      "body": "",
       "date": "2026-12-02",
       "published_at": "2026-12-02T10:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal",
-      "title_original": "ECB publishes new digital euro progress report",
-      "body_original": "",
-      "editorial_date": "2026-12-03"
+      "importance": "normal"
     },
     {
-      "title": "拉加德谈金融素养与欧洲家庭储蓄的长期用途",
+      "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-      "body": "演讲将家庭金融健康与欧洲投资需求联系起来，讨论长期储蓄回报、人口寿命和金融素养。这是政策讨论，不构成针对个人的投资建议。",
+      "body": "",
       "date": "2026-12-02",
       "published_at": "2026-12-02T09:40:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal",
-      "title_original": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-      "body_original": "",
-      "editorial_date": "2026-12-03"
+      "importance": "normal"
     },
     {
-      "title": "美联储允许 FedNow 转账使用中介机构",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "body": "美联储公布最终规则，允许美国银行和信用合作社通过中介参与 FedNow 转账，以支持更多私人部门应用场景。规则将在《联邦公报》公布后规定期限生效。",
+      "body": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "date": "2026-12-01",
       "published_at": "2026-12-01T21:00:00+00:00",
       "source": "Federal Reserve",
       "tags": [
         "Federal Reserve"
       ],
-      "importance": "normal",
-      "title_original": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "body_original": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "editorial_date": "2026-12-03"
+      "importance": "normal"
     },
     {
-      "title": "美国 SEC 指控摩根士丹利实体违反证券类互换报告规定",
+      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
-      "body": "仅翻译来源标题；原始网页正文未能访问，未核验正文，暂不概括指控细节或处理结果。",
+      "body": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
       "date": "2026-12-01",
       "published_at": "2026-12-01T16:00:52-05:00",
       "source": "SEC",
       "tags": [
         "SEC"
       ],
-      "importance": "normal",
-      "title_original": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-      "body_original": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
-      "editorial_date": "2026-12-03"
+      "importance": "normal"
     },
     {
-      "title": "奇波洛内接受 The Banker 采访",
+      "title": "Piero Cipollone: Interview with The Banker",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-      "body": "访谈说明数字欧元内部准备与立法进程是两个不同条件。技术准备推进不等于发行日期已经确定。",
+      "body": "",
       "date": "2026-12-01",
       "published_at": "2026-12-01T09:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal",
-      "title_original": "Piero Cipollone: Interview with The Banker",
-      "body_original": "",
-      "editorial_date": "2026-12-03"
+      "importance": "normal"
     },
     {
-      "title": "拉加德出席欧洲议会经济与货币事务委员会听证会",
+      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "body": "演讲回顾疫情、供给冲击及人工智能等政策挑战。这里只概述开篇内容，不推断未来利率路径。",
+      "body": "",
       "date": "2026-11-30",
       "published_at": "2026-11-30T15:30:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal",
-      "title_original": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "body_original": "",
-      "editorial_date": "2026-12-03"
+      "importance": "normal"
     },
     {
-      "title": "奇波洛内接受 The Asian Banker 采访",
+      "title": "Piero Cipollone: Interview with The Asian Banker",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-      "body": "访谈讨论连接欧洲与印度快速支付系统的潜在效率收益。计划和试点不等于服务已全面上线。",
+      "body": "",
       "date": "2026-11-30",
       "published_at": "2026-11-30T11:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal",
-      "title_original": "Piero Cipollone: Interview with The Asian Banker",
-      "body_original": "",
-      "editorial_date": "2026-12-03"
+      "importance": "normal"
     },
     {
-      "title": "武伊契奇接受 Kurier 采访",
+      "title": "Boris Vujčić: Interview with Kurier",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "body": "访谈讨论欧元区在危机中的价值与开放经济的韧性，内容属于受访者观点，不构成未来市场表现保证。",
+      "body": "",
       "date": "2026-11-28",
       "published_at": "2026-11-28T09:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal",
-      "title_original": "Boris Vujčić: Interview with Kurier",
-      "body_original": "",
-      "editorial_date": "2026-12-03"
+      "importance": "normal"
     },
     {
-      "title": "欧洲央行公布利率决策以外的理事会决定",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "body": "公告汇总支付基础设施及合格抵押品等决定，包括瑞典加入 T2 的安排和符合条件的 DLT 资产。具体资格仍受公告要求限制，不代表所有代币化资产均获接受。",
+      "body": "",
       "date": "2026-11-27",
       "published_at": "2026-11-27T15:00:00+01:00",
       "source": "ECB",
       "tags": [
         "ECB"
       ],
-      "importance": "normal",
-      "title_original": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "body_original": "",
-      "editorial_date": "2026-12-03"
-    },
-    {
-      "title": "欧洲央行发布10月消费者预期调查",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-      "body": "调查显示受访者短期通胀感知及预期上升，较长期预期的变化不同。消费者调查反映样本预期，不等同于未来实际通胀或央行政策承诺。",
-      "date": "2026-11-27",
-      "published_at": "2026-11-27T10:00:00+01:00",
-      "source": "ECB",
-      "tags": [
-        "ECB"
-      ],
-      "importance": "normal",
-      "title_original": "ECB Consumer Expectations Survey results – October 2026",
-      "body_original": "",
-      "editorial_date": "2026-12-03"
+      "importance": "normal"
     }
   ],
   "summary": {
@@ -391,11 +349,5 @@
       "近七日 14 条机构公告",
       "未核验栏目显示暂无更新"
     ]
-  },
-  "editorial": {
-    "date": "2026-12-03",
-    "items_applied": 14,
-    "editor": "Codex",
-    "mode": "source_grounded_chinese"
   }
 }
