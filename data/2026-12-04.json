@@ -1,7 +1,7 @@
 {
   "date": "2026年12月4日",
   "content_mode": "public",
-  "fetched_at": "2026-12-04T10:58:21.850140+00:00",
+  "fetched_at": "2026-12-04T20:13:10.808522+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -13,7 +13,7 @@
       "source": "SEC",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "status": "ok",
-      "items": 2
+      "items": 4
     },
     {
       "source": "ECB",
@@ -27,11 +27,11 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": "7,405.98",
-      "change": "+4.72",
-      "change_pct": "+0.06%",
-      "direction": "up",
-      "as_of": "2026-12-03T21:39:21+00:00",
+      "value": "7,290.32",
+      "change": "-115.66",
+      "change_pct": "-1.56%",
+      "direction": "down",
+      "as_of": "2026-12-04T20:13:09+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -39,11 +39,11 @@
     {
       "name": "NASDAQ",
       "symbol": "^IXIC",
-      "value": "24,773.02",
-      "change": "+84.01",
-      "change_pct": "+0.34%",
-      "direction": "up",
-      "as_of": "2026-12-03T22:15:59+00:00",
+      "value": "24,152.92",
+      "change": "-620.10",
+      "change_pct": "-2.50%",
+      "direction": "down",
+      "as_of": "2026-12-04T20:13:05+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
@@ -51,11 +51,11 @@
     {
       "name": "DOW",
       "symbol": "^DJI",
-      "value": "51,156.87",
-      "change": "-100.43",
-      "change_pct": "-0.20%",
+      "value": "50,759.96",
+      "change": "-396.91",
+      "change_pct": "-0.78%",
       "direction": "down",
-      "as_of": "2026-12-03T21:39:20+00:00",
+      "as_of": "2026-12-04T20:13:09+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
@@ -99,11 +99,11 @@
     {
       "name": "德国DAX",
       "symbol": "^GDAXI",
-      "value": "25,879.21",
-      "change": "+66.53",
-      "change_pct": "+0.26%",
+      "value": "25,917.05",
+      "change": "+104.37",
+      "change_pct": "+0.40%",
       "direction": "up",
-      "as_of": "2026-12-04T10:43:21+00:00",
+      "as_of": "2026-12-04T17:00:00+00:00",
       "currency": "EUR",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGDAXI/"
@@ -111,11 +111,11 @@
     {
       "name": "黄金期货",
       "symbol": "GC=F",
-      "value": "3,667.70",
-      "change": "-103.20",
-      "change_pct": "-2.74%",
-      "direction": "down",
-      "as_of": "2026-12-04T10:48:02+00:00",
+      "value": "3,809.50",
+      "change": "+38.60",
+      "change_pct": "+1.02%",
+      "direction": "up",
+      "as_of": "2026-12-04T20:03:05+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC%3DF/"
@@ -123,11 +123,11 @@
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": "82.65",
-      "change": "-1.71",
-      "change_pct": "-2.03%",
+      "value": "83.13",
+      "change": "-1.23",
+      "change_pct": "-1.46%",
       "direction": "down",
-      "as_of": "2026-12-04T10:48:16+00:00",
+      "as_of": "2026-12-04T20:03:02+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "51,143.98",
-      "change": "-1617.34",
-      "change_pct": "-3.07%",
+      "value": "48,433.42",
+      "change": "-4327.90",
+      "change_pct": "-8.20%",
       "direction": "down",
-      "as_of": "2026-12-04T10:58:19+00:00",
+      "as_of": "2026-12-04T20:13:04+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -147,11 +147,11 @@
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": "105.27",
-      "change": "+0.23",
-      "change_pct": "+0.22%",
-      "direction": "up",
-      "as_of": "2026-12-04T10:48:19+00:00",
+      "value": "104.91",
+      "change": "-0.13",
+      "change_pct": "-0.12%",
+      "direction": "down",
+      "as_of": "2026-12-04T20:03:07+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
@@ -159,17 +159,29 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6714",
-      "change": "+0.01",
-      "change_pct": "+0.17%",
+      "value": "6.6648",
+      "change": "+0.00",
+      "change_pct": "+0.07%",
       "direction": "up",
-      "as_of": "2026-12-04T10:58:20+00:00",
+      "as_of": "2026-12-04T20:13:08+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
     }
   ],
   "news": [
+    {
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "body": "",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T14:00:00+01:00",
+      "source": "ECB",
+      "tags": [
+        "ECB"
+      ],
+      "importance": "normal"
+    },
     {
       "title": "欧洲央行讨论欧元区的 AI 机遇与技术依赖",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
@@ -184,6 +196,30 @@
       "title_original": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
       "body_original": "",
       "editorial_date": "2026-12-04"
+    },
+    {
+      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "body": "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T08:55:00-05:00",
+      "source": "SEC",
+      "tags": [
+        "SEC"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "body": "The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and the…",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T06:47:02-05:00",
+      "source": "SEC",
+      "tags": [
+        "SEC"
+      ],
+      "importance": "normal"
     },
     {
       "title": "欧洲央行讨论不确定环境下的宏观审慎缓冲",
@@ -349,36 +385,6 @@
       "title_original": "Piero Cipollone: Interview with The Asian Banker",
       "body_original": "",
       "editorial_date": "2026-12-04"
-    },
-    {
-      "title": "武伊契奇接受 Kurier 采访",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "body": "访谈讨论欧元区在危机中的价值与开放经济的韧性，内容属于受访者观点，不构成未来市场表现保证。",
-      "date": "2026-11-28",
-      "published_at": "2026-11-28T09:00:00+01:00",
-      "source": "ECB",
-      "tags": [
-        "ECB"
-      ],
-      "importance": "normal",
-      "title_original": "Boris Vujčić: Interview with Kurier",
-      "body_original": "",
-      "editorial_date": "2026-12-04"
-    },
-    {
-      "title": "欧洲央行公布利率决策以外的理事会决定",
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "body": "公告汇总支付基础设施及合格抵押品等决定，包括瑞典加入 T2 的安排和符合条件的 DLT 资产。具体资格仍受公告要求限制，不代表所有代币化资产均获接受。",
-      "date": "2026-11-27",
-      "published_at": "2026-11-27T15:00:00+01:00",
-      "source": "ECB",
-      "tags": [
-        "ECB"
-      ],
-      "importance": "normal",
-      "title_original": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "body_original": "",
-      "editorial_date": "2026-12-04"
     }
   ],
   "summary": {
@@ -388,13 +394,13 @@
     "context": "价格来自 Yahoo Finance，可能延迟；每个标的显示实际报价时间。公告保留原文，不生成交易建议。",
     "key_points": [
       "已获取 12 个标的",
-      "近七日 14 条机构公告",
+      "近七日 16 条机构公告",
       "未核验栏目显示暂无更新"
     ]
   },
   "editorial": {
     "date": "2026-12-04",
-    "items_applied": 14,
+    "items_applied": 12,
     "editor": "Codex",
     "mode": "source_grounded_chinese"
   }
