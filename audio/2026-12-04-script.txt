@@ -1,11 +1,11 @@
 金融日报，2026年12月4日。以下为公开来源数据播报，报价可能延迟。
-S&P 500，7,405.98，变动百分之+0.06。
-NASDAQ，24,773.02，变动百分之+0.34。
-DOW，51,156.87，变动百分之-0.20。
+S&P 500，7,290.32，变动百分之-1.56。
+NASDAQ，24,152.92，变动百分之-2.50。
+DOW，50,759.96，变动百分之-0.78。
 上证指数，3,618.69，变动百分之-1.34。
 恒生指数，22,272.52，变动百分之-1.72。
 日经225，59,944.73，变动百分之-2.70。
-2026-12-04，ECB：Boris Vujčić: The AI opportunity for the euro area and the ECB。
-2026-12-02，ECB：Boris Vujčić: Effective macroprudential policy in an uncertain world。
-2026-12-02，ECB：Philip R. Lane: Interview with Die Zeit。
+2026-12-04，ECB：Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)。
+2026-12-04，ECB：欧洲央行讨论欧元区的 AI 机遇与技术依赖。
+2026-12-04，SEC：SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications。
 原文链接和具体报价时间见网站。以上不构成投资建议。
