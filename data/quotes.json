@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:51:38.290913+00:00",
+  "updated": "2026-12-04T10:46:04.103423+00:00",
   "source": "Yahoo Finance",
   "quotes": [
     {
@@ -77,11 +77,11 @@
     {
       "name": "德国DAX",
       "symbol": "^GDAXI",
-      "value": "25,759.99",
-      "change": "-52.69",
-      "change_pct": "-0.20%",
-      "direction": "down",
-      "as_of": "2026-12-04T08:36:36+00:00",
+      "value": "25,876.28",
+      "change": "+63.60",
+      "change_pct": "+0.25%",
+      "direction": "up",
+      "as_of": "2026-12-04T10:31:03+00:00",
       "currency": "EUR",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGDAXI/"
@@ -89,11 +89,11 @@
     {
       "name": "黄金期货",
       "symbol": "GC=F",
-      "value": "3,672.90",
-      "change": "-98.00",
-      "change_pct": "-2.60%",
+      "value": "3,668.30",
+      "change": "-102.60",
+      "change_pct": "-2.72%",
       "direction": "down",
-      "as_of": "2026-12-04T08:41:35+00:00",
+      "as_of": "2026-12-04T10:36:00+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC%3DF/"
@@ -101,11 +101,11 @@
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": "83.15",
-      "change": "-1.21",
-      "change_pct": "-1.43%",
+      "value": "82.53",
+      "change": "-1.83",
+      "change_pct": "-2.17%",
       "direction": "down",
-      "as_of": "2026-12-04T08:41:29+00:00",
+      "as_of": "2026-12-04T10:35:56+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
@@ -113,11 +113,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "50,620.92",
-      "change": "-2140.40",
-      "change_pct": "-4.06%",
+      "value": "51,457.37",
+      "change": "-1303.95",
+      "change_pct": "-2.47%",
       "direction": "down",
-      "as_of": "2026-12-04T08:51:32+00:00",
+      "as_of": "2026-12-04T10:46:01+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -125,11 +125,11 @@
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": "105.14",
-      "change": "+0.11",
-      "change_pct": "+0.10%",
+      "value": "105.24",
+      "change": "+0.20",
+      "change_pct": "+0.19%",
       "direction": "up",
-      "as_of": "2026-12-04T08:41:36+00:00",
+      "as_of": "2026-12-04T10:36:02+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
@@ -137,11 +137,11 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6694",
+      "value": "6.6715",
       "change": "+0.01",
-      "change_pct": "+0.14%",
+      "change_pct": "+0.17%",
       "direction": "up",
-      "as_of": "2026-12-04T08:51:36+00:00",
+      "as_of": "2026-12-04T10:46:02+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
