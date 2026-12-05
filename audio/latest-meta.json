@@ -1,9 +1,9 @@
 {
   "date": "2026-12-05",
-  "script_chars": 548,
+  "script_chars": 361,
   "segments": 11,
-  "audio_kb": 880,
+  "audio_kb": 897,
   "mode": "offline_source_narration",
-  "source_fetched_at": "2026-12-05T03:28:29.352835+00:00",
-  "generated_at": "2026-12-05T03:31:15.450141+00:00"
+  "source_fetched_at": "2026-12-05T19:46:27.097788+00:00",
+  "generated_at": "2026-12-05T19:47:27.308583+00:00"
 }
