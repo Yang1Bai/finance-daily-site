@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-05",
+  "news": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "title": "美联储批准 First Bancorp 合并申请",
+      "body": "美联储批准 First Bancorp 与 First Carolina Bancshares 的合并申请，以及相关银行合并和网点安排。这是具体交易的监管批准，不能推断其他交易也将获批。"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "title": "Lane：欧盟未来十年经济治理框架与独立财政机构的作用",
+      "body": "仅翻译来源标题；本条来源为 PDF，正文尚未核验，暂不概括具体政策观点。"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "title": "欧洲央行讨论欧元区的 AI 机遇与技术依赖",
+      "body": "Vujčić 的演讲讨论模型、算力等关键投入的控制权、企业采用能力和总体经济影响，并介绍欧洲央行自身的应用经验。演讲强调收益取决于技术建设与扩散能力，不能将企业案例直接等同于总体生产率提升。"
+    },
+    {
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "title": "美国 SEC 指控纳斯达克在微型股 IPO 申请审查中未遵守上市规则",
+      "body": "仅翻译来源标题；原始网页正文无法访问，未核验正文，暂不概括指控细节或处理结果。"
+    },
+    {
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "title": "美国 SEC 指控 Freedom Holding 及其首席执行官 Timur Turlov 涉嫌欺诈",
+      "body": "仅翻译来源标题；原始网页正文无法访问，未核验正文。标题涉及监管指控，不等同于法院已经认定违法。"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+      "title": "欧洲央行讨论不确定环境下的宏观审慎缓冲",
+      "body": "Vujčić 的演讲强调，单个银行稳健并不足以防范系统风险，需要建立和维持适当的宏观审慎缓冲，并结合资本及借款人层面的措施。"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+      "title": "Lane 访谈谈能源冲击与通胀前景",
+      "body": "Lane 将当前通胀压力主要归因于能源，并讨论向非能源价格的间接传导。他对通胀回落的判断取决于地缘局势、能源供应和冬季需求，属于条件性预期。"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+      "title": "Lane 比较 2026 年与 2019 年欧元收益率曲线",
+      "body": "演讲对比低通胀与利率下限时期的政策组合，以及当前供给冲击环境下的利率和资产负债表影响，强调长期收益率还受到国内货币政策之外的因素驱动。"
+    },
+    {
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "title": "美国 SEC 发布投资顾问代理投票责任指引",
+      "body": "仅翻译来源标题；原始网页正文未能访问，未核验正文，暂不概括具体要求。"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "title": "欧洲央行发布数字欧元项目进展报告",
+      "body": "报告介绍服务平台、连接服务和开放技术标准等准备工作。相关进展旨在提高潜在发行的准备度，及时完成立法仍是重要前提，不能据此认定已经发行。"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+      "title": "拉加德谈金融素养与欧洲家庭储蓄的长期用途",
+      "body": "演讲将家庭金融健康与欧洲投资需求联系起来，讨论长期储蓄回报、人口寿命和金融素养。这是政策讨论，不构成针对个人的投资建议。"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "title": "美联储允许 FedNow 转账使用中介机构",
+      "body": "美联储公布最终规则，允许美国银行和信用合作社通过中介参与 FedNow 转账，以支持更多私人部门应用场景。规则将在《联邦公报》公布后规定期限生效。"
+    },
+    {
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+      "title": "美国 SEC 指控摩根士丹利实体违反证券类互换报告规定",
+      "body": "仅翻译来源标题；原始网页正文未能访问，未核验正文，暂不概括指控细节或处理结果。"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "title": "奇波洛内接受 The Banker 采访",
+      "body": "访谈说明数字欧元内部准备与立法进程是两个不同条件。技术准备推进不等于发行日期已经确定。"
+    },
+    {
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+      "title": "拉加德出席欧洲议会经济与货币事务委员会听证会",
+      "body": "演讲回顾疫情、供给冲击及人工智能等政策挑战。这里只概述开篇内容，不推断未来利率路径。"
+    }
+  ],
+  "papers": []
+}
