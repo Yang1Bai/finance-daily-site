@@ -2,9 +2,9 @@
 S&P 500，7,222.54，变动百分之-1.02。
 NASDAQ，23,826.03，变动百分之-1.49。
 DOW，50,420.61，变动百分之-0.67。
-上证指数，3,600.62，变动百分之-0.50。
-恒生指数，22,351.86，变动百分之+0.36。
-日经225，59,023.95，变动百分之-1.01。
+上证指数，3,639.59，变动百分之+0.58。
+恒生指数，22,603.69，变动百分之+1.49。
+日经225，60,012.33，变动百分之+0.65。
 2026-12-07，SEC：SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme。
 2026-12-07，SEC：SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors。
 2026-12-04，Federal Reserve：Federal Reserve Board announces approval of application by First Bancorp。
