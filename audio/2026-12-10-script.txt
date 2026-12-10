@@ -2,10 +2,10 @@
 S&P 500，7,258.07，变动百分之+0.01。
 NASDAQ，24,063.38，变动百分之+0.16。
 DOW，50,735.17，变动百分之-0.01。
-上证指数，3,631.95，变动百分之-0.09。
-恒生指数，22,449.68，变动百分之+0.03。
-日经225，59,404.81，变动百分之+0.08。
+上证指数，3,652.71，变动百分之+0.36。
+恒生指数，22,424.43，变动百分之-0.57。
+日经225，59,814.04，变动百分之+0.77。
+2026-12-10，ECB：Frank Elderson: Interview with Milano Finanza。
 2026-12-09，Federal Reserve：Federal Reserve issues FOMC statement。
 2026-12-09，Federal Reserve：Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting。
-2026-12-09，ECB：Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography。
 原文链接和具体报价时间见网站。以上不构成投资建议。
