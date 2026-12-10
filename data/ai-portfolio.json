@@ -6496,12 +6496,6 @@
           "buy_date": "2026-08-28"
         },
         {
-          "ticker": "TSLA",
-          "shares": 3,
-          "avg_cost": 367.95,
-          "buy_date": "2026-08-31"
-        },
-        {
           "ticker": "XLF",
           "shares": 31,
           "avg_cost": 56.65,
@@ -6510,7 +6504,7 @@
         {
           "ticker": "CASH",
           "shares": 1,
-          "avg_cost": 5466.86
+          "avg_cost": 6513.92
         }
       ],
       "history": [
@@ -13712,6 +13706,34 @@
             }
           },
           "trades": [],
+          "note": "规则策略：无强势标的，持币观望"
+        },
+        {
+          "date": "2026-12-10",
+          "portfolio_value": 8608.39,
+          "baseline_value": 9805.58,
+          "cash": 6513.92,
+          "positions": {
+            "AAPL": {
+              "shares": 1,
+              "price": 352.27,
+              "value": 352.27
+            },
+            "XLF": {
+              "shares": 31,
+              "price": 56.2,
+              "value": 1742.2
+            }
+          },
+          "trades": [
+            {
+              "action": "SELL",
+              "ticker": "TSLA",
+              "shares": 3,
+              "price": 349.02,
+              "reason": "技术弱势(弱势)"
+            }
+          ],
           "note": "规则策略：无强势标的，持币观望"
         }
       ],
