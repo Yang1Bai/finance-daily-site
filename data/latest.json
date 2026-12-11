@@ -1,7 +1,7 @@
 {
   "date": "2026年12月11日",
   "content_mode": "public",
-  "fetched_at": "2026-12-11T05:08:32.034868+00:00",
+  "fetched_at": "2026-12-11T11:27:35.095875+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -19,7 +19,7 @@
       "source": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "items": 5
+      "items": 4
     }
   ],
   "missing_quotes": [],
@@ -51,11 +51,11 @@
     {
       "name": "DOW",
       "symbol": "^DJI",
-      "value": "49,148.60",
-      "change": "-1586.60",
+      "value": "49,148.59",
+      "change": "-1586.61",
       "change_pct": "-3.13%",
       "direction": "down",
-      "as_of": "2026-12-10T21:00:00+00:00",
+      "as_of": "2026-12-10T21:31:14+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
@@ -63,11 +63,11 @@
     {
       "name": "上证指数",
       "symbol": "000001.SS",
-      "value": "3,615.40",
-      "change": "-19.67",
-      "change_pct": "-0.54%",
+      "value": "3,629.10",
+      "change": "-5.97",
+      "change_pct": "-0.16%",
       "direction": "down",
-      "as_of": "2026-12-11T03:30:30+00:00",
+      "as_of": "2026-12-11T07:00:29+00:00",
       "currency": "CNY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/000001.SS/"
@@ -75,11 +75,11 @@
     {
       "name": "恒生指数",
       "symbol": "^HSI",
-      "value": "22,190.36",
-      "change": "-252.94",
-      "change_pct": "-1.13%",
+      "value": "22,227.41",
+      "change": "-215.89",
+      "change_pct": "-0.96%",
       "direction": "down",
-      "as_of": "2026-12-11T04:05:00+00:00",
+      "as_of": "2026-12-11T08:08:58+00:00",
       "currency": "HKD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EHSI/"
@@ -87,11 +87,11 @@
     {
       "name": "日经225",
       "symbol": "^N225",
-      "value": "57,873.52",
-      "change": "-1940.52",
-      "change_pct": "-3.24%",
+      "value": "57,564.61",
+      "change": "-2249.43",
+      "change_pct": "-3.76%",
       "direction": "down",
-      "as_of": "2026-12-11T04:53:30+00:00",
+      "as_of": "2026-12-11T06:45:03+00:00",
       "currency": "JPY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EN225/"
@@ -99,11 +99,11 @@
     {
       "name": "德国DAX",
       "symbol": "^GDAXI",
-      "value": "25,605.05",
-      "change": "-370.25",
-      "change_pct": "-1.43%",
+      "value": "25,132.92",
+      "change": "-472.13",
+      "change_pct": "-1.84%",
       "direction": "down",
-      "as_of": "2026-12-10T17:00:00+00:00",
+      "as_of": "2026-12-11T11:12:34+00:00",
       "currency": "EUR",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGDAXI/"
@@ -111,11 +111,11 @@
     {
       "name": "黄金期货",
       "symbol": "GC=F",
-      "value": "3,672.20",
-      "change": "-73.60",
-      "change_pct": "-1.96%",
-      "direction": "down",
-      "as_of": "2026-12-11T04:58:22+00:00",
+      "value": "3,757.20",
+      "change": "+11.40",
+      "change_pct": "+0.30%",
+      "direction": "up",
+      "as_of": "2026-12-11T11:17:33+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC%3DF/"
@@ -123,11 +123,11 @@
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": "79.82",
-      "change": "-2.09",
-      "change_pct": "-2.55%",
+      "value": "77.38",
+      "change": "-4.53",
+      "change_pct": "-5.53%",
       "direction": "down",
-      "as_of": "2026-12-11T04:58:31+00:00",
+      "as_of": "2026-12-11T11:17:31+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "46,732.29",
-      "change": "-143.32",
-      "change_pct": "-0.31%",
-      "direction": "down",
-      "as_of": "2026-12-11T05:08:27+00:00",
+      "value": "46,972.77",
+      "change": "+97.16",
+      "change_pct": "+0.21%",
+      "direction": "up",
+      "as_of": "2026-12-11T11:27:31+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -147,11 +147,11 @@
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": "105.63",
-      "change": "-0.04",
-      "change_pct": "-0.04%",
+      "value": "105.12",
+      "change": "-0.55",
+      "change_pct": "-0.52%",
       "direction": "down",
-      "as_of": "2026-12-11T04:58:24+00:00",
+      "as_of": "2026-12-11T11:17:34+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
@@ -159,11 +159,11 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6841",
-      "change": "+0.00",
-      "change_pct": "+0.03%",
-      "direction": "up",
-      "as_of": "2026-12-11T05:08:31+00:00",
+      "value": "6.6819",
+      "change": "-0.00",
+      "change_pct": "-0.00%",
+      "direction": "down",
+      "as_of": "2026-12-11T11:27:34+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
@@ -327,23 +327,23 @@
       "importance": "normal"
     },
     {
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "body": "",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T09:15:00+01:00",
-      "source": "ECB",
-      "tags": [
-        "ECB"
-      ],
-      "importance": "normal"
-    },
-    {
       "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
       "body": "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…",
       "date": "2026-12-04",
       "published_at": "2026-12-04T08:55:00-05:00",
+      "source": "SEC",
+      "tags": [
+        "SEC"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "body": "The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and the…",
+      "date": "2026-12-04",
+      "published_at": "2026-12-04T06:47:02-05:00",
       "source": "SEC",
       "tags": [
         "SEC"
@@ -358,7 +358,7 @@
     "context": "价格来自 Yahoo Finance，可能延迟；每个标的显示实际报价时间。公告保留原文，不生成交易建议。",
     "key_points": [
       "已获取 12 个标的",
-      "近七日 16 条机构公告",
+      "近七日 15 条机构公告",
       "未核验栏目显示暂无更新"
     ]
   }
