@@ -6496,9 +6496,15 @@
           "buy_date": "2026-10-22"
         },
         {
+          "ticker": "META",
+          "shares": 4,
+          "avg_cost": 687.34,
+          "buy_date": "2026-12-12"
+        },
+        {
           "ticker": "CASH",
           "shares": 1,
-          "avg_cost": 6855.35
+          "avg_cost": 4105.99
         }
       ],
       "history": [
@@ -13752,6 +13758,34 @@
             }
           ],
           "note": "规则策略：无强势标的，持币观望"
+        },
+        {
+          "date": "2026-12-12",
+          "portfolio_value": 8538.96,
+          "baseline_value": 9542.29,
+          "cash": 4105.99,
+          "positions": {
+            "XLF": {
+              "shares": 31,
+              "price": 54.31,
+              "value": 1683.61
+            },
+            "META": {
+              "shares": 4,
+              "price": 687.34,
+              "value": 2749.36
+            }
+          },
+          "trades": [
+            {
+              "action": "BUY",
+              "ticker": "META",
+              "shares": 4,
+              "price": 687.34,
+              "reason": "技术强势+动量+10.2%"
+            }
+          ],
+          "note": "规则策略：持有强势['META']，剔除弱势"
         }
       ],
       "display_name": "规则策略",
