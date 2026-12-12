@@ -1,7 +1,7 @@
 {
   "date": "2026年12月12日",
   "content_mode": "public",
-  "fetched_at": "2026-12-12T04:58:23.557230+00:00",
+  "fetched_at": "2026-12-12T11:46:05.694813+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -111,10 +111,10 @@
     {
       "name": "黄金期货",
       "symbol": "GC=F",
-      "value": "3,753.40",
-      "change": "+7.60",
-      "change_pct": "+0.20%",
-      "direction": "up",
+      "value": "3,743.70",
+      "change": "-2.10",
+      "change_pct": "-0.06%",
+      "direction": "down",
       "as_of": "2026-12-11T21:59:55+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
@@ -123,9 +123,9 @@
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": "76.95",
-      "change": "-4.96",
-      "change_pct": "-6.06%",
+      "value": "77.20",
+      "change": "-4.71",
+      "change_pct": "-5.75%",
       "direction": "down",
       "as_of": "2026-12-11T21:59:58+00:00",
       "currency": "USD",
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "47,556.90",
-      "change": "+622.43",
-      "change_pct": "+1.33%",
+      "value": "47,671.39",
+      "change": "+736.92",
+      "change_pct": "+1.57%",
       "direction": "up",
-      "as_of": "2026-12-12T04:58:20+00:00",
+      "as_of": "2026-12-12T11:46:02+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
