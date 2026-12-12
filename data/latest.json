@@ -1,7 +1,7 @@
 {
-  "date": "2026年12月11日",
+  "date": "2026年12月12日",
   "content_mode": "public",
-  "fetched_at": "2026-12-11T11:27:35.095875+00:00",
+  "fetched_at": "2026-12-12T04:58:23.557230+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -13,13 +13,13 @@
       "source": "SEC",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "status": "ok",
-      "items": 7
+      "items": 9
     },
     {
       "source": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "items": 4
+      "items": 3
     }
   ],
   "missing_quotes": [],
@@ -27,11 +27,11 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": "7,046.57",
-      "change": "-211.50",
-      "change_pct": "-2.91%",
-      "direction": "down",
-      "as_of": "2026-12-10T21:26:47+00:00",
+      "value": "7,066.17",
+      "change": "+19.60",
+      "change_pct": "+0.28%",
+      "direction": "up",
+      "as_of": "2026-12-11T21:39:52+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -39,11 +39,11 @@
     {
       "name": "NASDAQ",
       "symbol": "^IXIC",
-      "value": "23,334.34",
-      "change": "-729.04",
-      "change_pct": "-3.03%",
-      "direction": "down",
-      "as_of": "2026-12-10T22:15:59+00:00",
+      "value": "23,587.96",
+      "change": "+253.62",
+      "change_pct": "+1.09%",
+      "direction": "up",
+      "as_of": "2026-12-11T22:15:59+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
@@ -51,11 +51,11 @@
     {
       "name": "DOW",
       "symbol": "^DJI",
-      "value": "49,148.59",
-      "change": "-1586.61",
-      "change_pct": "-3.13%",
+      "value": "48,993.88",
+      "change": "-154.72",
+      "change_pct": "-0.31%",
       "direction": "down",
-      "as_of": "2026-12-10T21:31:14+00:00",
+      "as_of": "2026-12-11T21:40:00+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
@@ -64,8 +64,8 @@
       "name": "上证指数",
       "symbol": "000001.SS",
       "value": "3,629.10",
-      "change": "-5.97",
-      "change_pct": "-0.16%",
+      "change": "-23.61",
+      "change_pct": "-0.65%",
       "direction": "down",
       "as_of": "2026-12-11T07:00:29+00:00",
       "currency": "CNY",
@@ -76,8 +76,8 @@
       "name": "恒生指数",
       "symbol": "^HSI",
       "value": "22,227.41",
-      "change": "-215.89",
-      "change_pct": "-0.96%",
+      "change": "-196.99",
+      "change_pct": "-0.88%",
       "direction": "down",
       "as_of": "2026-12-11T08:08:58+00:00",
       "currency": "HKD",
@@ -99,11 +99,11 @@
     {
       "name": "德国DAX",
       "symbol": "^GDAXI",
-      "value": "25,132.92",
-      "change": "-472.13",
-      "change_pct": "-1.84%",
+      "value": "25,315.60",
+      "change": "-289.50",
+      "change_pct": "-1.13%",
       "direction": "down",
-      "as_of": "2026-12-11T11:12:34+00:00",
+      "as_of": "2026-12-11T17:00:00+00:00",
       "currency": "EUR",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGDAXI/"
@@ -111,11 +111,11 @@
     {
       "name": "黄金期货",
       "symbol": "GC=F",
-      "value": "3,757.20",
-      "change": "+11.40",
-      "change_pct": "+0.30%",
+      "value": "3,753.40",
+      "change": "+7.60",
+      "change_pct": "+0.20%",
       "direction": "up",
-      "as_of": "2026-12-11T11:17:33+00:00",
+      "as_of": "2026-12-11T21:59:55+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC%3DF/"
@@ -123,11 +123,11 @@
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": "77.38",
-      "change": "-4.53",
-      "change_pct": "-5.53%",
+      "value": "76.95",
+      "change": "-4.96",
+      "change_pct": "-6.06%",
       "direction": "down",
-      "as_of": "2026-12-11T11:17:31+00:00",
+      "as_of": "2026-12-11T21:59:58+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "46,972.77",
-      "change": "+97.16",
-      "change_pct": "+0.21%",
+      "value": "47,556.90",
+      "change": "+622.43",
+      "change_pct": "+1.33%",
       "direction": "up",
-      "as_of": "2026-12-11T11:27:31+00:00",
+      "as_of": "2026-12-12T04:58:20+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -147,11 +147,11 @@
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": "105.12",
-      "change": "-0.55",
-      "change_pct": "-0.52%",
+      "value": "105.49",
+      "change": "-0.01",
+      "change_pct": "-0.01%",
       "direction": "down",
-      "as_of": "2026-12-11T11:17:34+00:00",
+      "as_of": "2026-12-11T21:59:59+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
@@ -159,17 +159,77 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6819",
-      "change": "-0.00",
-      "change_pct": "-0.00%",
-      "direction": "down",
-      "as_of": "2026-12-11T11:27:34+00:00",
+      "value": "6.6841",
+      "change": "+0.00",
+      "change_pct": "+0.03%",
+      "direction": "up",
+      "as_of": "2026-12-11T21:59:31+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
     }
   ],
   "news": [
+    {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "body": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T16:00:00+00:00",
+      "source": "Federal Reserve",
+      "tags": [
+        "Federal Reserve"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+      "body": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T14:00:00-05:00",
+      "source": "SEC",
+      "tags": [
+        "SEC"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+      "body": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T12:39:07-05:00",
+      "source": "SEC",
+      "tags": [
+        "SEC"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+      "body": "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T11:18:00-05:00",
+      "source": "SEC",
+      "tags": [
+        "SEC"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+      "body": "The Securities and Exchange Commission’s Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its 2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11T10:20:46-05:00",
+      "source": "SEC",
+      "tags": [
+        "SEC"
+      ],
+      "importance": "normal"
+    },
     {
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
@@ -289,66 +349,6 @@
         "SEC"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-      "body": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
-      "date": "2026-12-07",
-      "published_at": "2026-12-07T12:09:00-05:00",
-      "source": "SEC",
-      "tags": [
-        "SEC"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "body": "Federal Reserve Board announces approval of application by First Bancorp",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T21:30:00+00:00",
-      "source": "Federal Reserve",
-      "tags": [
-        "Federal Reserve"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-      "body": "",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T14:00:00+01:00",
-      "source": "ECB",
-      "tags": [
-        "ECB"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-      "body": "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T08:55:00-05:00",
-      "source": "SEC",
-      "tags": [
-        "SEC"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
-      "body": "The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and the…",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04T06:47:02-05:00",
-      "source": "SEC",
-      "tags": [
-        "SEC"
-      ],
-      "importance": "normal"
     }
   ],
   "summary": {
@@ -358,7 +358,7 @@
     "context": "价格来自 Yahoo Finance，可能延迟；每个标的显示实际报价时间。公告保留原文，不生成交易建议。",
     "key_points": [
       "已获取 12 个标的",
-      "近七日 15 条机构公告",
+      "近七日 16 条机构公告",
       "未核验栏目显示暂无更新"
     ]
   }
