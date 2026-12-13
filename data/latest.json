@@ -1,7 +1,7 @@
 {
-  "date": "2026年12月12日",
+  "date": "2026年12月13日",
   "content_mode": "public",
-  "fetched_at": "2026-12-12T11:46:05.694813+00:00",
+  "fetched_at": "2026-12-13T03:45:41.500029+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -40,7 +40,7 @@
       "name": "NASDAQ",
       "symbol": "^IXIC",
       "value": "23,587.96",
-      "change": "+253.62",
+      "change": "+253.66",
       "change_pct": "+1.09%",
       "direction": "up",
       "as_of": "2026-12-11T22:15:59+00:00",
@@ -55,7 +55,7 @@
       "change": "-154.72",
       "change_pct": "-0.31%",
       "direction": "down",
-      "as_of": "2026-12-11T21:40:00+00:00",
+      "as_of": "2026-12-11T21:40:01+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
@@ -67,7 +67,7 @@
       "change": "-23.61",
       "change_pct": "-0.65%",
       "direction": "down",
-      "as_of": "2026-12-11T07:00:29+00:00",
+      "as_of": "2026-12-11T07:00:25+00:00",
       "currency": "CNY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/000001.SS/"
@@ -88,7 +88,7 @@
       "name": "日经225",
       "symbol": "^N225",
       "value": "57,564.61",
-      "change": "-2249.43",
+      "change": "-2249.39",
       "change_pct": "-3.76%",
       "direction": "down",
       "as_of": "2026-12-11T06:45:03+00:00",
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "47,671.39",
-      "change": "+736.92",
-      "change_pct": "+1.57%",
+      "value": "48,006.04",
+      "change": "+404.57",
+      "change_pct": "+0.85%",
       "direction": "up",
-      "as_of": "2026-12-12T11:46:02+00:00",
+      "as_of": "2026-12-13T03:45:36+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
