@@ -1,25 +1,25 @@
 {
-  "date": "2026年12月14日",
+  "date": "2026年12月15日",
   "content_mode": "public",
-  "fetched_at": "2026-12-14T03:04:05.069351+00:00",
+  "fetched_at": "2026-12-15T09:20:39.727083+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "status": "ok",
-      "items": 4
+      "status": "unavailable",
+      "error": "HTTPError"
     },
     {
       "source": "SEC",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "status": "ok",
-      "items": 9
+      "items": 8
     },
     {
       "source": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "items": 3
+      "items": 4
     }
   ],
   "missing_quotes": [],
@@ -27,11 +27,11 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": "7,066.17",
-      "change": "+19.60",
-      "change_pct": "+0.28%",
-      "direction": "up",
-      "as_of": "2026-12-11T21:39:52+00:00",
+      "value": "6,984.58",
+      "change": "-81.59",
+      "change_pct": "-1.15%",
+      "direction": "down",
+      "as_of": "2026-12-14T21:53:31+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -39,11 +39,11 @@
     {
       "name": "NASDAQ",
       "symbol": "^IXIC",
-      "value": "23,587.96",
-      "change": "+253.66",
-      "change_pct": "+1.09%",
-      "direction": "up",
-      "as_of": "2026-12-11T22:15:59+00:00",
+      "value": "23,308.75",
+      "change": "-279.21",
+      "change_pct": "-1.18%",
+      "direction": "down",
+      "as_of": "2026-12-14T22:15:59+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
@@ -51,11 +51,11 @@
     {
       "name": "DOW",
       "symbol": "^DJI",
-      "value": "48,993.88",
-      "change": "-154.72",
-      "change_pct": "-0.31%",
+      "value": "48,499.55",
+      "change": "-494.35",
+      "change_pct": "-1.01%",
       "direction": "down",
-      "as_of": "2026-12-11T21:40:01+00:00",
+      "as_of": "2026-12-14T21:53:36+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
@@ -63,11 +63,11 @@
     {
       "name": "上证指数",
       "symbol": "000001.SS",
-      "value": "3,641.11",
-      "change": "+12.01",
-      "change_pct": "+0.33%",
-      "direction": "up",
-      "as_of": "2026-12-14T02:49:00+00:00",
+      "value": "3,627.56",
+      "change": "-1.54",
+      "change_pct": "-0.04%",
+      "direction": "down",
+      "as_of": "2026-12-15T07:00:24+00:00",
       "currency": "CNY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/000001.SS/"
@@ -75,11 +75,11 @@
     {
       "name": "恒生指数",
       "symbol": "^HSI",
-      "value": "22,325.64",
-      "change": "+98.23",
-      "change_pct": "+0.44%",
-      "direction": "up",
-      "as_of": "2026-12-14T02:49:02+00:00",
+      "value": "22,126.36",
+      "change": "-101.04",
+      "change_pct": "-0.45%",
+      "direction": "down",
+      "as_of": "2026-12-15T08:09:12+00:00",
       "currency": "HKD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EHSI/"
@@ -87,11 +87,11 @@
     {
       "name": "日经225",
       "symbol": "^N225",
-      "value": "58,771.65",
-      "change": "+1207.04",
-      "change_pct": "+2.10%",
-      "direction": "up",
-      "as_of": "2026-12-14T02:35:03+00:00",
+      "value": "58,198.21",
+      "change": "-485.35",
+      "change_pct": "-0.83%",
+      "direction": "down",
+      "as_of": "2026-12-15T06:45:03+00:00",
       "currency": "JPY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EN225/"
@@ -99,11 +99,11 @@
     {
       "name": "德国DAX",
       "symbol": "^GDAXI",
-      "value": "25,315.60",
-      "change": "-289.50",
-      "change_pct": "-1.13%",
+      "value": "25,307.13",
+      "change": "-51.19",
+      "change_pct": "-0.20%",
       "direction": "down",
-      "as_of": "2026-12-11T17:00:00+00:00",
+      "as_of": "2026-12-15T09:05:38+00:00",
       "currency": "EUR",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGDAXI/"
@@ -111,11 +111,11 @@
     {
       "name": "黄金期货",
       "symbol": "GC=F",
-      "value": "3,735.80",
-      "change": "-7.90",
-      "change_pct": "-0.21%",
-      "direction": "down",
-      "as_of": "2026-12-14T02:53:57+00:00",
+      "value": "3,724.50",
+      "change": "+34.90",
+      "change_pct": "+0.95%",
+      "direction": "up",
+      "as_of": "2026-12-15T09:10:35+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC%3DF/"
@@ -123,11 +123,11 @@
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": "77.74",
-      "change": "+0.54",
-      "change_pct": "+0.70%",
-      "direction": "up",
-      "as_of": "2026-12-14T02:53:58+00:00",
+      "value": "77.21",
+      "change": "-0.31",
+      "change_pct": "-0.40%",
+      "direction": "down",
+      "as_of": "2026-12-15T09:10:35+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "47,553.98",
-      "change": "-28.48",
-      "change_pct": "-0.06%",
+      "value": "44,590.24",
+      "change": "-1107.01",
+      "change_pct": "-2.42%",
       "direction": "down",
-      "as_of": "2026-12-14T03:04:01+00:00",
+      "as_of": "2026-12-15T09:20:37+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -147,11 +147,11 @@
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": "105.53",
-      "change": "+0.03",
-      "change_pct": "+0.03%",
+      "value": "105.93",
+      "change": "+0.02",
+      "change_pct": "+0.01%",
       "direction": "up",
-      "as_of": "2026-12-14T02:54:03+00:00",
+      "as_of": "2026-12-15T09:10:36+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
@@ -159,11 +159,11 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6863",
+      "value": "6.7020",
       "change": "+0.00",
-      "change_pct": "+0.03%",
+      "change_pct": "+0.07%",
       "direction": "up",
-      "as_of": "2026-12-14T03:04:04+00:00",
+      "as_of": "2026-12-15T09:20:39+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
@@ -171,14 +171,38 @@
   ],
   "news": [
     {
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "body": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "date": "2026-12-11",
-      "published_at": "2026-12-11T16:00:00+00:00",
-      "source": "Federal Reserve",
+      "title": "ECB selects design for new euro banknotes",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "body": "",
+      "date": "2026-12-14",
+      "published_at": "2026-12-14T17:40:00+01:00",
+      "source": "ECB",
       "tags": [
-        "Federal Reserve"
+        "ECB"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "body": "",
+      "date": "2026-12-14",
+      "published_at": "2026-12-14T16:00:00+01:00",
+      "source": "ECB",
+      "tags": [
+        "ECB"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "body": "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
+      "date": "2026-12-14",
+      "published_at": "2026-12-14T11:45:00-05:00",
+      "source": "SEC",
+      "tags": [
+        "SEC"
       ],
       "importance": "normal"
     },
@@ -231,18 +255,6 @@
       "importance": "normal"
     },
     {
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "body": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "date": "2026-12-10",
-      "published_at": "2026-12-10T16:45:00+00:00",
-      "source": "Federal Reserve",
-      "tags": [
-        "Federal Reserve"
-      ],
-      "importance": "normal"
-    },
-    {
       "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
       "body": "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
@@ -263,30 +275,6 @@
       "source": "ECB",
       "tags": [
         "ECB"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "body": "Federal Reserve issues FOMC statement",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T19:00:00+00:00",
-      "source": "Federal Reserve",
-      "tags": [
-        "Federal Reserve"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "body": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09T19:00:00+00:00",
-      "source": "Federal Reserve",
-      "tags": [
-        "Federal Reserve"
       ],
       "importance": "normal"
     },
@@ -315,35 +303,11 @@
       "importance": "normal"
     },
     {
-      "title": "Philip R. Lane: Interview with Le Monde",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-      "body": "",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08T08:30:00+01:00",
-      "source": "ECB",
-      "tags": [
-        "ECB"
-      ],
-      "importance": "normal"
-    },
-    {
       "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
       "body": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
       "date": "2026-12-08",
       "published_at": "2026-12-08T07:10:05-05:00",
-      "source": "SEC",
-      "tags": [
-        "SEC"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-      "body": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
-      "date": "2026-12-07",
-      "published_at": "2026-12-07T12:58:00-05:00",
       "source": "SEC",
       "tags": [
         "SEC"
@@ -358,7 +322,7 @@
     "context": "价格来自 Yahoo Finance，可能延迟；每个标的显示实际报价时间。公告保留原文，不生成交易建议。",
     "key_points": [
       "已获取 12 个标的",
-      "近七日 16 条机构公告",
+      "近七日 12 条机构公告",
       "未核验栏目显示暂无更新"
     ]
   }
