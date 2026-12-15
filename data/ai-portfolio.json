@@ -6490,21 +6490,21 @@
     "rule_based": {
       "holdings": [
         {
-          "ticker": "XLF",
-          "shares": 31,
-          "avg_cost": 56.65,
-          "buy_date": "2026-10-22"
-        },
-        {
           "ticker": "META",
           "shares": 4,
           "avg_cost": 687.34,
           "buy_date": "2026-12-12"
         },
         {
+          "ticker": "AVGO",
+          "shares": 7,
+          "avg_cost": 354.89,
+          "buy_date": "2026-12-15"
+        },
+        {
           "ticker": "CASH",
           "shares": 1,
-          "avg_cost": 4105.99
+          "avg_cost": 3277.78
         }
       ],
       "history": [
@@ -13786,6 +13786,41 @@
             }
           ],
           "note": "规则策略：持有强势['META']，剔除弱势"
+        },
+        {
+          "date": "2026-12-15",
+          "portfolio_value": 8436.13,
+          "baseline_value": 9451.1,
+          "cash": 3277.78,
+          "positions": {
+            "META": {
+              "shares": 4,
+              "price": 668.53,
+              "value": 2674.12
+            },
+            "AVGO": {
+              "shares": 7,
+              "price": 354.89,
+              "value": 2484.23
+            }
+          },
+          "trades": [
+            {
+              "action": "SELL",
+              "ticker": "XLF",
+              "shares": 31,
+              "price": 53.42,
+              "reason": "技术弱势(弱势)"
+            },
+            {
+              "action": "BUY",
+              "ticker": "AVGO",
+              "shares": 7,
+              "price": 354.89,
+              "reason": "技术强势+动量+6.4%"
+            }
+          ],
+          "note": "规则策略：持有强势['AVGO']，剔除弱势"
         }
       ],
       "display_name": "规则策略",
