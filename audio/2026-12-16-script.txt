@@ -2,9 +2,9 @@
 S&P 500，6,893.46，变动百分之-1.30。
 NASDAQ，23,106.43，变动百分之-0.87。
 DOW，47,713.51，变动百分之-1.62。
-上证指数，3,635.09，变动百分之+0.21。
-恒生指数，21,985.47，变动百分之-0.64。
-日经225，58,357.29，变动百分之+0.27。
+上证指数，3,622.14，变动百分之-0.15。
+恒生指数，21,956.81，变动百分之-0.77。
+日经225，58,033.11，变动百分之-0.28。
 2026-12-15，SEC：SEC Hosts Examinations Summit With CFTC, FINRA and NFA。
 2026-12-14，ECB：ECB selects design for new euro banknotes。
 2026-12-14，ECB：ECB adopts opinions on appointment of its future President and two Executive Board members。
