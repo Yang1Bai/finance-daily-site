@@ -13821,6 +13821,26 @@
             }
           ],
           "note": "规则策略：持有强势['AVGO']，剔除弱势"
+        },
+        {
+          "date": "2026-12-16",
+          "portfolio_value": NaN,
+          "baseline_value": NaN,
+          "cash": 3277.78,
+          "positions": {
+            "META": {
+              "shares": 4,
+              "price": NaN,
+              "value": NaN
+            },
+            "AVGO": {
+              "shares": 7,
+              "price": NaN,
+              "value": NaN
+            }
+          },
+          "trades": [],
+          "note": "规则策略：无强势标的，持币观望"
         }
       ],
       "display_name": "规则策略",
