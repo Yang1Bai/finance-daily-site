@@ -13841,6 +13841,26 @@
           },
           "trades": [],
           "note": "规则策略：无强势标的，持币观望"
+        },
+        {
+          "date": "2026-12-17",
+          "portfolio_value": 8816.33,
+          "baseline_value": 9729.68,
+          "cash": 3277.78,
+          "positions": {
+            "META": {
+              "shares": 4,
+              "price": 703.8,
+              "value": 2815.2
+            },
+            "AVGO": {
+              "shares": 7,
+              "price": 389.05,
+              "value": 2723.35
+            }
+          },
+          "trades": [],
+          "note": "规则策略：无强势标的，持币观望"
         }
       ],
       "display_name": "规则策略",
