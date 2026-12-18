@@ -6502,9 +6502,15 @@
           "buy_date": "2026-12-15"
         },
         {
+          "ticker": "AMD",
+          "shares": 2,
+          "avg_cost": 512.84,
+          "buy_date": "2026-12-18"
+        },
+        {
           "ticker": "CASH",
           "shares": 1,
-          "avg_cost": 3277.78
+          "avg_cost": 2252.1
         }
       ],
       "history": [
@@ -13861,6 +13867,39 @@
           },
           "trades": [],
           "note": "规则策略：无强势标的，持币观望"
+        },
+        {
+          "date": "2026-12-18",
+          "portfolio_value": 8864.97,
+          "baseline_value": 9841.3,
+          "cash": 2252.1,
+          "positions": {
+            "META": {
+              "shares": 4,
+              "price": 712.46,
+              "value": 2849.84
+            },
+            "AVGO": {
+              "shares": 7,
+              "price": 391.05,
+              "value": 2737.35
+            },
+            "AMD": {
+              "shares": 2,
+              "price": 512.84,
+              "value": 1025.68
+            }
+          },
+          "trades": [
+            {
+              "action": "BUY",
+              "ticker": "AMD",
+              "shares": 2,
+              "price": 512.84,
+              "reason": "技术强势+动量+4.8%"
+            }
+          ],
+          "note": "规则策略：持有强势['AMD']，剔除弱势"
         }
       ],
       "display_name": "规则策略",
