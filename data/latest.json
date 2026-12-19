@@ -1,7 +1,7 @@
 {
-  "date": "2026年12月18日",
+  "date": "2026年12月19日",
   "content_mode": "public",
-  "fetched_at": "2026-12-18T17:16:29.439568+00:00",
+  "fetched_at": "2026-12-19T01:05:49.179008+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -13,7 +13,7 @@
       "source": "SEC",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "source": "ECB",
@@ -27,11 +27,11 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": "7,309.61",
-      "change": "+113.01",
-      "change_pct": "+1.57%",
+      "value": "7,301.33",
+      "change": "+104.73",
+      "change_pct": "+1.46%",
       "direction": "up",
-      "as_of": "2026-12-18T17:16:27+00:00",
+      "as_of": "2026-12-18T21:40:32+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -39,11 +39,11 @@
     {
       "name": "NASDAQ",
       "symbol": "^IXIC",
-      "value": "24,797.20",
-      "change": "+377.03",
-      "change_pct": "+1.54%",
+      "value": "24,888.18",
+      "change": "+468.00",
+      "change_pct": "+1.92%",
       "direction": "up",
-      "as_of": "2026-12-18T17:16:27+00:00",
+      "as_of": "2026-12-18T22:15:59+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
@@ -51,11 +51,11 @@
     {
       "name": "DOW",
       "symbol": "^DJI",
-      "value": "49,804.99",
-      "change": "+831.20",
-      "change_pct": "+1.70%",
+      "value": "49,574.63",
+      "change": "+600.84",
+      "change_pct": "+1.23%",
       "direction": "up",
-      "as_of": "2026-12-18T17:16:28+00:00",
+      "as_of": "2026-12-18T21:40:41+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
@@ -111,11 +111,11 @@
     {
       "name": "黄金期货",
       "symbol": "GC=F",
-      "value": "3,667.30",
-      "change": "-67.30",
-      "change_pct": "-1.80%",
+      "value": "3,675.10",
+      "change": "-59.50",
+      "change_pct": "-1.59%",
       "direction": "down",
-      "as_of": "2026-12-18T17:06:26+00:00",
+      "as_of": "2026-12-18T21:59:56+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC%3DF/"
@@ -123,11 +123,11 @@
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": "80.96",
-      "change": "+0.05",
-      "change_pct": "+0.06%",
+      "value": "81.05",
+      "change": "+0.14",
+      "change_pct": "+0.17%",
       "direction": "up",
-      "as_of": "2026-12-18T17:06:26+00:00",
+      "as_of": "2026-12-18T21:59:53+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "45,310.45",
-      "change": "+540.98",
-      "change_pct": "+1.21%",
+      "value": "46,279.42",
+      "change": "+576.69",
+      "change_pct": "+1.26%",
       "direction": "up",
-      "as_of": "2026-12-18T17:16:23+00:00",
+      "as_of": "2026-12-19T01:05:44+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -147,11 +147,11 @@
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": "106.27",
-      "change": "+0.22",
-      "change_pct": "+0.21%",
+      "value": "106.44",
+      "change": "+0.40",
+      "change_pct": "+0.37%",
       "direction": "up",
-      "as_of": "2026-12-18T17:06:27+00:00",
+      "as_of": "2026-12-18T21:59:58+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
@@ -159,17 +159,29 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.7085",
+      "value": "6.7108",
       "change": "-0.00",
-      "change_pct": "-0.06%",
+      "change_pct": "-0.03%",
       "direction": "down",
-      "as_of": "2026-12-18T17:16:27+00:00",
+      "as_of": "2026-12-18T21:59:45+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
     }
   ],
   "news": [
+    {
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "body": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "date": "2026-12-18",
+      "published_at": "2026-12-18T16:12:39-05:00",
+      "source": "SEC",
+      "tags": [
+        "SEC"
+      ],
+      "importance": "normal"
+    },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
@@ -325,30 +337,6 @@
         "SEC"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
-      "body": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
-      "date": "2026-12-11",
-      "published_at": "2026-12-11T14:00:00-05:00",
-      "source": "SEC",
-      "tags": [
-        "SEC"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
-      "body": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
-      "date": "2026-12-11",
-      "published_at": "2026-12-11T12:39:07-05:00",
-      "source": "SEC",
-      "tags": [
-        "SEC"
-      ],
-      "importance": "normal"
     }
   ],
   "summary": {
@@ -358,7 +346,7 @@
     "context": "价格来自 Yahoo Finance，可能延迟；每个标的显示实际报价时间。公告保留原文，不生成交易建议。",
     "key_points": [
       "已获取 12 个标的",
-      "近七日 15 条机构公告",
+      "近七日 14 条机构公告",
       "未核验栏目显示暂无更新"
     ]
   }
