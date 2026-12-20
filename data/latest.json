@@ -1,7 +1,7 @@
 {
-  "date": "2026年12月19日",
+  "date": "2026年12月20日",
   "content_mode": "public",
-  "fetched_at": "2026-12-19T16:26:01.061270+00:00",
+  "fetched_at": "2026-12-20T16:41:07.405127+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "47,159.99",
-      "change": "+1457.26",
-      "change_pct": "+3.19%",
-      "direction": "up",
-      "as_of": "2026-12-19T16:25:48+00:00",
+      "value": "46,544.94",
+      "change": "-493.13",
+      "change_pct": "-1.05%",
+      "direction": "down",
+      "as_of": "2026-12-20T16:41:01+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
