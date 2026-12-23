@@ -6508,9 +6508,21 @@
           "buy_date": "2026-12-18"
         },
         {
+          "ticker": "AMZN",
+          "shares": 3,
+          "avg_cost": 272.83,
+          "buy_date": "2026-12-22"
+        },
+        {
+          "ticker": "JD",
+          "shares": 37,
+          "avg_cost": 26.85,
+          "buy_date": "2026-12-22"
+        },
+        {
           "ticker": "CASH",
           "shares": 1,
-          "avg_cost": 2252.1
+          "avg_cost": 440.16
         }
       ],
       "history": [
@@ -13925,6 +13937,56 @@
           },
           "trades": [],
           "note": "规则策略：无强势标的，持币观望"
+        },
+        {
+          "date": "2026-12-22",
+          "portfolio_value": 8854.12,
+          "baseline_value": 9859.02,
+          "cash": 440.16,
+          "positions": {
+            "META": {
+              "shares": 4,
+              "price": 732.04,
+              "value": 2928.16
+            },
+            "AVGO": {
+              "shares": 7,
+              "price": 388.94,
+              "value": 2722.58
+            },
+            "AMD": {
+              "shares": 2,
+              "price": 475.64,
+              "value": 951.28
+            },
+            "AMZN": {
+              "shares": 3,
+              "price": 272.83,
+              "value": 818.49
+            },
+            "JD": {
+              "shares": 37,
+              "price": 26.85,
+              "value": 993.45
+            }
+          },
+          "trades": [
+            {
+              "action": "BUY",
+              "ticker": "AMZN",
+              "shares": 3,
+              "price": 272.83,
+              "reason": "技术强势+动量+6.8%"
+            },
+            {
+              "action": "BUY",
+              "ticker": "JD",
+              "shares": 37,
+              "price": 26.85,
+              "reason": "技术强势+动量+6.1%"
+            }
+          ],
+          "note": "规则策略：持有强势['AMZN', 'JD']，剔除弱势"
         }
       ],
       "display_name": "规则策略",
