@@ -1,7 +1,7 @@
 {
   "date": "2026年12月23日",
   "content_mode": "public",
-  "fetched_at": "2026-12-23T02:01:31.032950+00:00",
+  "fetched_at": "2026-12-23T18:34:01.584300+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -13,7 +13,7 @@
       "source": "SEC",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "ECB",
@@ -27,11 +27,11 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": "7,318.07",
-      "change": "+16.74",
-      "change_pct": "+0.23%",
+      "value": "7,357.01",
+      "change": "+38.94",
+      "change_pct": "+0.53%",
       "direction": "up",
-      "as_of": "2026-12-22T21:36:55+00:00",
+      "as_of": "2026-12-23T18:34:00+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -39,11 +39,11 @@
     {
       "name": "NASDAQ",
       "symbol": "^IXIC",
-      "value": "24,745.98",
-      "change": "-271.30",
-      "change_pct": "-1.08%",
-      "direction": "down",
-      "as_of": "2026-12-22T22:15:59+00:00",
+      "value": "24,934.74",
+      "change": "+188.76",
+      "change_pct": "+0.76%",
+      "direction": "up",
+      "as_of": "2026-12-23T18:33:58+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
@@ -51,11 +51,11 @@
     {
       "name": "DOW",
       "symbol": "^DJI",
-      "value": "49,781.23",
-      "change": "+206.63",
-      "change_pct": "+0.42%",
+      "value": "50,019.37",
+      "change": "+238.14",
+      "change_pct": "+0.48%",
       "direction": "up",
-      "as_of": "2026-12-22T21:37:04+00:00",
+      "as_of": "2026-12-23T18:34:01+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
@@ -63,11 +63,11 @@
     {
       "name": "上证指数",
       "symbol": "000001.SS",
-      "value": "3,596.76",
-      "change": "-6.30",
-      "change_pct": "-0.17%",
+      "value": "3,578.63",
+      "change": "-41.11",
+      "change_pct": "-1.14%",
       "direction": "down",
-      "as_of": "2026-12-23T01:46:30+00:00",
+      "as_of": "2026-12-23T07:00:29+00:00",
       "currency": "CNY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/000001.SS/"
@@ -75,11 +75,11 @@
     {
       "name": "恒生指数",
       "symbol": "^HSI",
-      "value": "22,594.92",
-      "change": "+364.24",
-      "change_pct": "+1.64%",
+      "value": "22,593.49",
+      "change": "+586.89",
+      "change_pct": "+2.67%",
       "direction": "up",
-      "as_of": "2026-12-23T01:46:28+00:00",
+      "as_of": "2026-12-23T08:08:32+00:00",
       "currency": "HKD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EHSI/"
@@ -87,11 +87,11 @@
     {
       "name": "日经225",
       "symbol": "^N225",
-      "value": "60,448.57",
-      "change": "-565.03",
-      "change_pct": "-0.93%",
+      "value": "60,196.63",
+      "change": "-816.97",
+      "change_pct": "-1.34%",
       "direction": "down",
-      "as_of": "2026-12-23T01:46:25+00:00",
+      "as_of": "2026-12-23T06:45:03+00:00",
       "currency": "JPY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EN225/"
@@ -99,11 +99,11 @@
     {
       "name": "德国DAX",
       "symbol": "^GDAXI",
-      "value": "25,939.93",
-      "change": "+475.03",
-      "change_pct": "+1.87%",
+      "value": "26,305.62",
+      "change": "+365.69",
+      "change_pct": "+1.41%",
       "direction": "up",
-      "as_of": "2026-12-22T17:00:00+00:00",
+      "as_of": "2026-12-23T17:00:00+00:00",
       "currency": "EUR",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGDAXI/"
@@ -111,11 +111,11 @@
     {
       "name": "黄金期货",
       "symbol": "GC=F",
-      "value": "3,615.10",
-      "change": "+7.80",
-      "change_pct": "+0.22%",
+      "value": "3,620.20",
+      "change": "+12.90",
+      "change_pct": "+0.36%",
       "direction": "up",
-      "as_of": "2026-12-23T01:51:26+00:00",
+      "as_of": "2026-12-23T18:24:00+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC%3DF/"
@@ -123,11 +123,11 @@
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": "84.16",
-      "change": "-0.18",
-      "change_pct": "-0.21%",
+      "value": "81.27",
+      "change": "-3.07",
+      "change_pct": "-3.64%",
       "direction": "down",
-      "as_of": "2026-12-23T01:51:06+00:00",
+      "as_of": "2026-12-23T18:23:56+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "47,222.85",
-      "change": "-750.66",
-      "change_pct": "-1.56%",
+      "value": "46,926.71",
+      "change": "-1046.80",
+      "change_pct": "-2.18%",
       "direction": "down",
-      "as_of": "2026-12-23T02:01:24+00:00",
+      "as_of": "2026-12-23T18:33:56+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -147,11 +147,11 @@
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": "106.16",
-      "change": "+0.05",
-      "change_pct": "+0.05%",
+      "value": "106.34",
+      "change": "+0.23",
+      "change_pct": "+0.22%",
       "direction": "up",
-      "as_of": "2026-12-23T01:51:30+00:00",
+      "as_of": "2026-12-23T18:24:00+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
@@ -159,11 +159,11 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.7101",
-      "change": "+0.00",
-      "change_pct": "+0.00%",
-      "direction": "neutral",
-      "as_of": "2026-12-23T02:01:30+00:00",
+      "value": "6.7098",
+      "change": "-0.00",
+      "change_pct": "-0.00%",
+      "direction": "down",
+      "as_of": "2026-12-23T18:33:58+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
@@ -337,18 +337,6 @@
         "ECB"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-      "body": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
-      "date": "2026-12-16",
-      "published_at": "2026-12-16T09:30:24-05:00",
-      "source": "SEC",
-      "tags": [
-        "SEC"
-      ],
-      "importance": "normal"
     }
   ],
   "summary": {
@@ -358,7 +346,7 @@
     "context": "价格来自 Yahoo Finance，可能延迟；每个标的显示实际报价时间。公告保留原文，不生成交易建议。",
     "key_points": [
       "已获取 12 个标的",
-      "近七日 15 条机构公告",
+      "近七日 14 条机构公告",
       "未核验栏目显示暂无更新"
     ]
   }
