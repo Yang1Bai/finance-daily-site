@@ -13987,6 +13987,41 @@
             }
           ],
           "note": "规则策略：持有强势['AMZN', 'JD']，剔除弱势"
+        },
+        {
+          "date": "2026-12-23",
+          "portfolio_value": 8951.07,
+          "baseline_value": 9936.68,
+          "cash": 440.16,
+          "positions": {
+            "META": {
+              "shares": 4,
+              "price": 730.22,
+              "value": 2920.88
+            },
+            "AVGO": {
+              "shares": 7,
+              "price": 399.65,
+              "value": 2797.55
+            },
+            "AMD": {
+              "shares": 2,
+              "price": 487.62,
+              "value": 975.24
+            },
+            "AMZN": {
+              "shares": 3,
+              "price": 273.24,
+              "value": 819.72
+            },
+            "JD": {
+              "shares": 37,
+              "price": 26.96,
+              "value": 997.52
+            }
+          },
+          "trades": [],
+          "note": "规则策略：无强势标的，持币观望"
         }
       ],
       "display_name": "规则策略",
