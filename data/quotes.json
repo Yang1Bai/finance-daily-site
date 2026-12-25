@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:38:44.510314+00:00",
+  "updated": "2026-12-25T19:11:35.983321+00:00",
   "source": "Yahoo Finance",
   "quotes": [
     {
@@ -30,7 +30,7 @@
       "name": "DOW",
       "symbol": "^DJI",
       "value": "50,539.15",
-      "change": "+432.69",
+      "change": "+432.65",
       "change_pct": "+0.86%",
       "direction": "up",
       "as_of": "2026-12-24T18:50:51+00:00",
@@ -41,11 +41,11 @@
     {
       "name": "上证指数",
       "symbol": "000001.SS",
-      "value": "3,583.72",
-      "change": "-40.54",
-      "change_pct": "-1.12%",
+      "value": "3,557.74",
+      "change": "-20.89",
+      "change_pct": "-0.58%",
       "direction": "down",
-      "as_of": "2026-12-24T07:00:29+00:00",
+      "as_of": "2026-12-25T07:00:19+00:00",
       "currency": "CNY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/000001.SS/"
@@ -54,8 +54,8 @@
       "name": "恒生指数",
       "symbol": "^HSI",
       "value": "22,697.41",
-      "change": "+482.61",
-      "change_pct": "+2.17%",
+      "change": "+103.91",
+      "change_pct": "+0.46%",
       "direction": "up",
       "as_of": "2026-12-24T04:09:14+00:00",
       "currency": "HKD",
@@ -65,11 +65,11 @@
     {
       "name": "日经225",
       "symbol": "^N225",
-      "value": "60,498.67",
-      "change": "-116.72",
-      "change_pct": "-0.19%",
+      "value": "60,245.04",
+      "change": "-370.35",
+      "change_pct": "-0.61%",
       "direction": "down",
-      "as_of": "2026-12-25T01:23:40+00:00",
+      "as_of": "2026-12-25T06:45:03+00:00",
       "currency": "JPY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EN225/"
@@ -113,11 +113,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "49,387.23",
-      "change": "+194.42",
-      "change_pct": "+0.40%",
+      "value": "49,355.22",
+      "change": "+162.41",
+      "change_pct": "+0.33%",
       "direction": "up",
-      "as_of": "2026-12-25T01:38:39+00:00",
+      "as_of": "2026-12-25T19:11:31+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -137,11 +137,11 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6828",
+      "value": "6.6841",
       "change": "+0.00",
-      "change_pct": "+0.05%",
+      "change_pct": "+0.07%",
       "direction": "up",
-      "as_of": "2026-12-25T01:38:40+00:00",
+      "as_of": "2026-12-25T08:00:00+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
