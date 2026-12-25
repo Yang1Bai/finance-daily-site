@@ -1,7 +1,7 @@
 {
   "date": "2026年12月25日",
   "content_mode": "public",
-  "fetched_at": "2026-12-25T02:17:08.149690+00:00",
+  "fetched_at": "2026-12-25T18:13:41.705480+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -13,13 +13,13 @@
       "source": "SEC",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "status": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "source": "ECB",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "items": 6
+      "items": 4
     }
   ],
   "missing_quotes": [],
@@ -52,7 +52,7 @@
       "name": "DOW",
       "symbol": "^DJI",
       "value": "50,539.15",
-      "change": "+432.69",
+      "change": "+432.65",
       "change_pct": "+0.86%",
       "direction": "up",
       "as_of": "2026-12-24T18:50:51+00:00",
@@ -63,11 +63,11 @@
     {
       "name": "上证指数",
       "symbol": "000001.SS",
-      "value": "3,585.67",
-      "change": "+1.94",
-      "change_pct": "+0.05%",
-      "direction": "up",
-      "as_of": "2026-12-25T02:02:05+00:00",
+      "value": "3,557.74",
+      "change": "-20.89",
+      "change_pct": "-0.58%",
+      "direction": "down",
+      "as_of": "2026-12-25T07:00:19+00:00",
       "currency": "CNY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/000001.SS/"
@@ -76,7 +76,7 @@
       "name": "恒生指数",
       "symbol": "^HSI",
       "value": "22,697.41",
-      "change": "+103.92",
+      "change": "+103.91",
       "change_pct": "+0.46%",
       "direction": "up",
       "as_of": "2026-12-24T04:09:14+00:00",
@@ -87,11 +87,11 @@
     {
       "name": "日经225",
       "symbol": "^N225",
-      "value": "60,440.33",
-      "change": "-175.06",
-      "change_pct": "-0.29%",
+      "value": "60,245.04",
+      "change": "-370.35",
+      "change_pct": "-0.61%",
       "direction": "down",
-      "as_of": "2026-12-25T02:02:05+00:00",
+      "as_of": "2026-12-25T06:45:03+00:00",
       "currency": "JPY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EN225/"
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "49,473.01",
-      "change": "+280.20",
-      "change_pct": "+0.57%",
+      "value": "49,356.90",
+      "change": "+164.09",
+      "change_pct": "+0.33%",
       "direction": "up",
-      "as_of": "2026-12-25T02:16:53+00:00",
+      "as_of": "2026-12-25T18:13:37+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -159,11 +159,11 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6837",
+      "value": "6.6841",
       "change": "+0.00",
-      "change_pct": "+0.06%",
+      "change_pct": "+0.07%",
       "direction": "up",
-      "as_of": "2026-12-25T02:17:01+00:00",
+      "as_of": "2026-12-25T08:00:00+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
@@ -253,42 +253,6 @@
         "SEC"
       ],
       "importance": "normal"
-    },
-    {
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-      "body": "",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T15:00:00+01:00",
-      "source": "ECB",
-      "tags": [
-        "ECB"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "ECB wage tracker at 2.7% in 2027",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-      "body": "",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T10:00:00+01:00",
-      "source": "ECB",
-      "tags": [
-        "ECB"
-      ],
-      "importance": "normal"
-    },
-    {
-      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
-      "body": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18T08:50:00-05:00",
-      "source": "SEC",
-      "tags": [
-        "SEC"
-      ],
-      "importance": "normal"
     }
   ],
   "summary": {
@@ -298,7 +262,7 @@
     "context": "价格来自 Yahoo Finance，可能延迟；每个标的显示实际报价时间。公告保留原文，不生成交易建议。",
     "key_points": [
       "已获取 12 个标的",
-      "近七日 10 条机构公告",
+      "近七日 7 条机构公告",
       "未核验栏目显示暂无更新"
     ]
   }
