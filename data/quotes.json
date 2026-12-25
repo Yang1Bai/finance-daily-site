@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:40:34.628131+00:00",
+  "updated": "2026-12-25T01:38:44.510314+00:00",
   "source": "Yahoo Finance",
   "quotes": [
     {
@@ -65,11 +65,11 @@
     {
       "name": "日经225",
       "symbol": "^N225",
-      "value": "60,615.39",
-      "change": "+418.76",
-      "change_pct": "+0.70%",
-      "direction": "up",
-      "as_of": "2026-12-24T06:45:03+00:00",
+      "value": "60,498.67",
+      "change": "-116.72",
+      "change_pct": "-0.19%",
+      "direction": "down",
+      "as_of": "2026-12-25T01:23:40+00:00",
       "currency": "JPY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EN225/"
@@ -113,11 +113,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "49,276.11",
-      "change": "+2275.64",
-      "change_pct": "+4.84%",
+      "value": "49,387.23",
+      "change": "+194.42",
+      "change_pct": "+0.40%",
       "direction": "up",
-      "as_of": "2026-12-24T23:40:31+00:00",
+      "as_of": "2026-12-25T01:38:39+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -126,9 +126,9 @@
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
       "value": "106.06",
-      "change": "-0.30",
-      "change_pct": "-0.28%",
-      "direction": "down",
+      "change": "+0.00",
+      "change_pct": "+0.00%",
+      "direction": "neutral",
       "as_of": "2026-12-24T23:04:34+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
@@ -137,11 +137,11 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6796",
-      "change": "-0.03",
-      "change_pct": "-0.42%",
-      "direction": "down",
-      "as_of": "2026-12-24T23:40:02+00:00",
+      "value": "6.6828",
+      "change": "+0.00",
+      "change_pct": "+0.05%",
+      "direction": "up",
+      "as_of": "2026-12-25T01:38:40+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
