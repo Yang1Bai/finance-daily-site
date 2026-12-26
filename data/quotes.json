@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:31:48.592452+00:00",
+  "updated": "2026-12-26T07:59:20.701925+00:00",
   "source": "Yahoo Finance",
   "quotes": [
     {
@@ -42,8 +42,8 @@
       "name": "上证指数",
       "symbol": "000001.SS",
       "value": "3,557.74",
-      "change": "-20.89",
-      "change_pct": "-0.58%",
+      "change": "-25.98",
+      "change_pct": "-0.73%",
       "direction": "down",
       "as_of": "2026-12-25T07:00:19+00:00",
       "currency": "CNY",
@@ -54,7 +54,7 @@
       "name": "恒生指数",
       "symbol": "^HSI",
       "value": "22,697.41",
-      "change": "+103.91",
+      "change": "+103.92",
       "change_pct": "+0.46%",
       "direction": "up",
       "as_of": "2026-12-24T04:09:14+00:00",
@@ -113,11 +113,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "49,986.56",
-      "change": "+128.68",
-      "change_pct": "+0.26%",
-      "direction": "up",
-      "as_of": "2026-12-26T01:31:44+00:00",
+      "value": "49,202.59",
+      "change": "-655.29",
+      "change_pct": "-1.31%",
+      "direction": "down",
+      "as_of": "2026-12-26T07:59:14+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
