@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:29:56.125705+00:00",
+  "updated": "2026-12-26T01:31:48.592452+00:00",
   "source": "Yahoo Finance",
   "quotes": [
     {
@@ -113,11 +113,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "49,835.71",
-      "change": "+642.90",
-      "change_pct": "+1.31%",
+      "value": "49,986.56",
+      "change": "+128.68",
+      "change_pct": "+0.26%",
       "direction": "up",
-      "as_of": "2026-12-25T23:29:50+00:00",
+      "as_of": "2026-12-26T01:31:44+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
