@@ -14092,6 +14092,41 @@
           },
           "trades": [],
           "note": "规则策略：持有强势['QQQ', 'GOOGL', 'SPY']，剔除弱势"
+        },
+        {
+          "date": "2026-12-28",
+          "portfolio_value": 8990.36,
+          "baseline_value": 9992.69,
+          "cash": 440.16,
+          "positions": {
+            "META": {
+              "shares": 4,
+              "price": 729.11,
+              "value": 2916.44
+            },
+            "AVGO": {
+              "shares": 7,
+              "price": 404.12,
+              "value": 2828.84
+            },
+            "AMD": {
+              "shares": 2,
+              "price": 484.13,
+              "value": 968.26
+            },
+            "AMZN": {
+              "shares": 3,
+              "price": 274.04,
+              "value": 822.12
+            },
+            "JD": {
+              "shares": 37,
+              "price": 27.42,
+              "value": 1014.54
+            }
+          },
+          "trades": [],
+          "note": "规则策略：持有强势['QQQ']，剔除弱势"
         }
       ],
       "display_name": "规则策略",
