@@ -1,13 +1,13 @@
 {
-  "date": "2026年12月30日",
+  "date": "2026年12月31日",
   "content_mode": "public",
-  "fetched_at": "2026-12-30T18:57:33.335301+00:00",
+  "fetched_at": "2026-12-31T02:20:14.146918+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "source": "SEC",
@@ -27,11 +27,11 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": "7,320.05",
-      "change": "-73.35",
-      "change_pct": "-0.99%",
+      "value": "7,331.44",
+      "change": "-61.96",
+      "change_pct": "-0.84%",
       "direction": "down",
-      "as_of": "2026-12-30T18:57:32+00:00",
+      "as_of": "2026-12-30T21:31:57+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -39,11 +39,11 @@
     {
       "name": "NASDAQ",
       "symbol": "^IXIC",
-      "value": "24,649.35",
-      "change": "-286.98",
-      "change_pct": "-1.15%",
+      "value": "24,729.82",
+      "change": "-206.51",
+      "change_pct": "-0.83%",
       "direction": "down",
-      "as_of": "2026-12-30T18:57:30+00:00",
+      "as_of": "2026-12-30T22:15:59+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
@@ -51,11 +51,11 @@
     {
       "name": "DOW",
       "symbol": "^DJI",
-      "value": "49,970.23",
-      "change": "-485.71",
-      "change_pct": "-0.96%",
+      "value": "49,962.51",
+      "change": "-493.43",
+      "change_pct": "-0.98%",
       "direction": "down",
-      "as_of": "2026-12-30T18:57:32+00:00",
+      "as_of": "2026-12-30T21:32:20+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
@@ -63,11 +63,11 @@
     {
       "name": "上证指数",
       "symbol": "000001.SS",
-      "value": "3,583.57",
-      "change": "+29.90",
-      "change_pct": "+0.84%",
-      "direction": "up",
-      "as_of": "2026-12-30T07:00:29+00:00",
+      "value": "3,578.86",
+      "change": "-4.71",
+      "change_pct": "-0.13%",
+      "direction": "down",
+      "as_of": "2026-12-31T02:05:05+00:00",
       "currency": "CNY",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/000001.SS/"
@@ -75,11 +75,11 @@
     {
       "name": "恒生指数",
       "symbol": "^HSI",
-      "value": "22,723.81",
-      "change": "+340.21",
-      "change_pct": "+1.52%",
-      "direction": "up",
-      "as_of": "2026-12-30T08:09:10+00:00",
+      "value": "22,601.96",
+      "change": "-121.85",
+      "change_pct": "-0.54%",
+      "direction": "down",
+      "as_of": "2026-12-31T02:05:12+00:00",
       "currency": "HKD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EHSI/"
@@ -111,11 +111,11 @@
     {
       "name": "黄金期货",
       "symbol": "GC=F",
-      "value": "3,528.60",
-      "change": "-35.60",
-      "change_pct": "-1.00%",
+      "value": "3,541.70",
+      "change": "-22.50",
+      "change_pct": "-0.63%",
       "direction": "down",
-      "as_of": "2026-12-30T18:04:56+00:00",
+      "as_of": "2026-12-31T02:04:58+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC%3DF/"
@@ -123,11 +123,11 @@
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": "76.98",
-      "change": "-1.95",
-      "change_pct": "-2.47%",
+      "value": "78.49",
+      "change": "-0.44",
+      "change_pct": "-0.56%",
       "direction": "down",
-      "as_of": "2026-12-30T18:04:56+00:00",
+      "as_of": "2026-12-31T02:04:56+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "48,261.21",
-      "change": "+227.49",
-      "change_pct": "+0.47%",
+      "value": "50,858.79",
+      "change": "+917.63",
+      "change_pct": "+1.84%",
       "direction": "up",
-      "as_of": "2026-12-30T18:57:20+00:00",
+      "as_of": "2026-12-31T02:20:11+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
@@ -147,11 +147,11 @@
     {
       "name": "美元指数",
       "symbol": "DX-Y.NYB",
-      "value": "106.95",
-      "change": "+0.14",
-      "change_pct": "+0.13%",
+      "value": "107.04",
+      "change": "+0.04",
+      "change_pct": "+0.04%",
       "direction": "up",
-      "as_of": "2026-12-30T18:47:32+00:00",
+      "as_of": "2026-12-31T02:10:12+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
@@ -159,17 +159,29 @@
     {
       "name": "USD/CNH",
       "symbol": "CNH=X",
-      "value": "6.6612",
-      "change": "-0.01",
-      "change_pct": "-0.12%",
-      "direction": "down",
-      "as_of": "2026-12-30T18:57:31+00:00",
+      "value": "6.6653",
+      "change": "+0.01",
+      "change_pct": "+0.10%",
+      "direction": "up",
+      "as_of": "2026-12-31T02:20:13+00:00",
       "currency": "CNH",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNH%3DX/"
     }
   ],
   "news": [
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "body": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T19:00:00+00:00",
+      "source": "Federal Reserve",
+      "tags": [
+        "Federal Reserve"
+      ],
+      "importance": "normal"
+    },
     {
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
@@ -202,7 +214,7 @@
     "context": "价格来自 Yahoo Finance，可能延迟；每个标的显示实际报价时间。公告保留原文，不生成交易建议。",
     "key_points": [
       "已获取 12 个标的",
-      "近七日 2 条机构公告",
+      "近七日 3 条机构公告",
       "未核验栏目显示暂无更新"
     ]
   }

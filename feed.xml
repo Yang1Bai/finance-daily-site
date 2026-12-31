@@ -5,23 +5,29 @@
     <description>每日全球金融市场公开来源摘要</description>
     <link>https://yang1bai.github.io/finance-daily-site/</link>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:57:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:20:15 +0000</lastBuildDate>
     <item>
-      <title>金融日报 2026年12月30日</title>
+      <title>金融日报 2026年12月31日</title>
       <description>今日金融市场摘要已更新</description>
-      <pubDate>Wed, 30 Dec 2026 18:57:34 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 02:20:15 +0000</pubDate>
     </item>
+  <item>
+    <title>Minutes of the Federal Open Market Committee, December 8-9, 2026</title>
+    <description>Minutes of the Federal Open Market Committee, December 8-9, 2026</description>
+    <link>https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm</link>
+    <pubDate>Thu, 31 Dec 2026 02:20:15 +0000</pubDate>
+  </item>
   <item>
     <title>Agencies release annual asset-size thresholds under Community Reinvestment Act regulations</title>
     <description>Agencies release annual asset-size thresholds under Community Reinvestment Act regulations</description>
     <link>https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm</link>
-    <pubDate>Wed, 30 Dec 2026 18:57:34 +0000</pubDate>
+    <pubDate>Thu, 31 Dec 2026 02:20:15 +0000</pubDate>
   </item>
   <item>
     <title>Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung</title>
     <description></description>
     <link>https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html</link>
-    <pubDate>Wed, 30 Dec 2026 18:57:34 +0000</pubDate>
+    <pubDate>Thu, 31 Dec 2026 02:20:15 +0000</pubDate>
   </item>
   </channel>
 </rss>

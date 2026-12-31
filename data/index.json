@@ -1174,5 +1174,11 @@
     "date_cn": "2026年12月30日",
     "indices_count": 12,
     "news_count": 2
+  },
+  {
+    "date_iso": "2026-12-31",
+    "date_cn": "2026年12月31日",
+    "indices_count": 12,
+    "news_count": 3
   }
 ]
