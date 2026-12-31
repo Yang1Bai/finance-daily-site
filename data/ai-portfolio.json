@@ -14162,6 +14162,41 @@
           },
           "trades": [],
           "note": "规则策略：无强势标的，持币观望"
+        },
+        {
+          "date": "2026-12-30",
+          "portfolio_value": NaN,
+          "baseline_value": NaN,
+          "cash": 440.16,
+          "positions": {
+            "META": {
+              "shares": 4,
+              "price": NaN,
+              "value": NaN
+            },
+            "AVGO": {
+              "shares": 7,
+              "price": NaN,
+              "value": NaN
+            },
+            "AMD": {
+              "shares": 2,
+              "price": NaN,
+              "value": NaN
+            },
+            "AMZN": {
+              "shares": 3,
+              "price": NaN,
+              "value": NaN
+            },
+            "JD": {
+              "shares": 37,
+              "price": NaN,
+              "value": NaN
+            }
+          },
+          "trades": [],
+          "note": "规则策略：无强势标的，持币观望"
         }
       ],
       "display_name": "规则策略",
