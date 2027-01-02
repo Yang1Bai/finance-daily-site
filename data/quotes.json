@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:39:56.180852+00:00",
+  "updated": "2027-01-02T02:08:56.623541+00:00",
   "source": "Yahoo Finance",
   "quotes": [
     {
@@ -54,7 +54,7 @@
       "name": "恒生指数",
       "symbol": "^HSI",
       "value": "22,773.48",
-      "change": "+49.68",
+      "change": "+49.67",
       "change_pct": "+0.22%",
       "direction": "up",
       "as_of": "2026-12-31T04:08:52+00:00",
@@ -113,11 +113,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "48,857.29",
-      "change": "-465.15",
-      "change_pct": "-0.94%",
+      "value": "47,217.91",
+      "change": "-119.53",
+      "change_pct": "-0.25%",
       "direction": "down",
-      "as_of": "2027-01-01T20:39:49+00:00",
+      "as_of": "2027-01-02T02:08:54+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
