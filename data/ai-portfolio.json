@@ -14232,6 +14232,41 @@
           },
           "trades": [],
           "note": "规则策略：无强势标的，持币观望"
+        },
+        {
+          "date": "2027-01-01",
+          "portfolio_value": 8690.22,
+          "baseline_value": 9787.45,
+          "cash": 440.16,
+          "positions": {
+            "META": {
+              "shares": 4,
+              "price": 703.13,
+              "value": 2812.52
+            },
+            "AVGO": {
+              "shares": 7,
+              "price": 386.85,
+              "value": 2707.95
+            },
+            "AMD": {
+              "shares": 2,
+              "price": 466.37,
+              "value": 932.74
+            },
+            "AMZN": {
+              "shares": 3,
+              "price": 270.02,
+              "value": 810.06
+            },
+            "JD": {
+              "shares": 37,
+              "price": 26.67,
+              "value": 986.79
+            }
+          },
+          "trades": [],
+          "note": "规则策略：无强势标的，持币观望"
         }
       ],
       "display_name": "规则策略",
