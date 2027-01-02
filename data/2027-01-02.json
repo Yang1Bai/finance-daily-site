@@ -1,0 +1,209 @@
+{
+  "date": "2027年1月2日",
+  "content_mode": "public",
+  "fetched_at": "2027-01-02T02:31:25.602751+00:00",
+  "sources": [
+    {
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "source": "SEC",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "ok",
+      "items": 0
+    },
+    {
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/rss/press.html",
+      "status": "ok",
+      "items": 0
+    }
+  ],
+  "missing_quotes": [],
+  "indices": [
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "value": "7,265.61",
+      "change": "-65.83",
+      "change_pct": "-0.90%",
+      "direction": "down",
+      "as_of": "2026-12-31T21:30:26+00:00",
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+    },
+    {
+      "name": "NASDAQ",
+      "symbol": "^IXIC",
+      "value": "24,493.17",
+      "change": "-236.65",
+      "change_pct": "-0.96%",
+      "direction": "down",
+      "as_of": "2026-12-31T22:15:59+00:00",
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+    },
+    {
+      "name": "DOW",
+      "symbol": "^DJI",
+      "value": "49,520.78",
+      "change": "-441.72",
+      "change_pct": "-0.88%",
+      "direction": "down",
+      "as_of": "2026-12-31T21:30:41+00:00",
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/"
+    },
+    {
+      "name": "上证指数",
+      "symbol": "000001.SS",
+      "value": "3,610.97",
+      "change": "+27.40",
+      "change_pct": "+0.76%",
+      "direction": "up",
+      "as_of": "2026-12-31T07:00:24+00:00",
+      "currency": "CNY",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/000001.SS/"
+    },
+    {
+      "name": "恒生指数",
+      "symbol": "^HSI",
+      "value": "22,773.48",
+      "change": "+49.67",
+      "change_pct": "+0.22%",
+      "direction": "up",
+      "as_of": "2026-12-31T04:08:52+00:00",
+      "currency": "HKD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EHSI/"
+    },
+    {
+      "name": "日经225",
+      "symbol": "^N225",
+      "value": "61,060.46",
+      "change": "+304.65",
+      "change_pct": "+0.50%",
+      "direction": "up",
+      "as_of": "2026-12-30T06:45:03+00:00",
+      "currency": "JPY",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EN225/"
+    },
+    {
+      "name": "德国DAX",
+      "symbol": "^GDAXI",
+      "value": "26,585.06",
+      "change": "+91.42",
+      "change_pct": "+0.35%",
+      "direction": "up",
+      "as_of": "2026-12-30T17:00:00+00:00",
+      "currency": "EUR",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGDAXI/"
+    },
+    {
+      "name": "黄金期货",
+      "symbol": "GC=F",
+      "value": "3,588.90",
+      "change": "+55.30",
+      "change_pct": "+1.56%",
+      "direction": "up",
+      "as_of": "2026-12-31T21:59:55+00:00",
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/GC%3DF/"
+    },
+    {
+      "name": "原油 WTI",
+      "symbol": "CL=F",
+      "value": "80.64",
+      "change": "+4.28",
+      "change_pct": "+5.61%",
+      "direction": "up",
+      "as_of": "2026-12-31T21:59:58+00:00",
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CL%3DF/"
+    },
+    {
+      "name": "BTC/USD",
+      "symbol": "BTC-USD",
+      "value": "47,190.33",
+      "change": "-147.11",
+      "change_pct": "-0.31%",
+      "direction": "down",
+      "as_of": "2027-01-02T02:31:19+00:00",
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/"
+    },
+    {
+      "name": "美元指数",
+      "symbol": "DX-Y.NYB",
+      "value": "107.45",
+      "change": "+0.01",
+      "change_pct": "+0.01%",
+      "direction": "up",
+      "as_of": "2026-12-31T23:00:03+00:00",
+      "currency": "USD",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+    },
+    {
+      "name": "USD/CNH",
+      "symbol": "CNH=X",
+      "value": "6.6670",
+      "change": "+0.00",
+      "change_pct": "+0.00%",
+      "direction": "up",
+      "as_of": "2027-01-01T03:45:23+00:00",
+      "currency": "CNH",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNH%3DX/"
+    }
+  ],
+  "news": [
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "body": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T19:00:00+00:00",
+      "source": "Federal Reserve",
+      "tags": [
+        "Federal Reserve"
+      ],
+      "importance": "normal"
+    },
+    {
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "body": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T19:00:00+00:00",
+      "source": "Federal Reserve",
+      "tags": [
+        "Federal Reserve"
+      ],
+      "importance": "normal"
+    }
+  ],
+  "summary": {
+    "headline": "公开来源行情与机构公告",
+    "sentiment": "neutral",
+    "vix": "N/A",
+    "context": "价格来自 Yahoo Finance，可能延迟；每个标的显示实际报价时间。公告保留原文，不生成交易建议。",
+    "key_points": [
+      "已获取 12 个标的",
+      "近七日 2 条机构公告",
+      "未核验栏目显示暂无更新"
+    ]
+  }
+}

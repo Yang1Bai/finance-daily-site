@@ -1,7 +1,7 @@
 {
-  "date": "2027年1月1日",
+  "date": "2027年1月2日",
   "content_mode": "public",
-  "fetched_at": "2027-01-01T19:21:28.198240+00:00",
+  "fetched_at": "2027-01-02T02:31:25.602751+00:00",
   "sources": [
     {
       "source": "Federal Reserve",
@@ -76,7 +76,7 @@
       "name": "恒生指数",
       "symbol": "^HSI",
       "value": "22,773.48",
-      "change": "+49.68",
+      "change": "+49.67",
       "change_pct": "+0.22%",
       "direction": "up",
       "as_of": "2026-12-31T04:08:52+00:00",
@@ -135,11 +135,11 @@
     {
       "name": "BTC/USD",
       "symbol": "BTC-USD",
-      "value": "49,034.42",
-      "change": "-288.02",
-      "change_pct": "-0.58%",
+      "value": "47,190.33",
+      "change": "-147.11",
+      "change_pct": "-0.31%",
       "direction": "down",
-      "as_of": "2027-01-01T19:21:25+00:00",
+      "as_of": "2027-01-02T02:31:19+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTC-USD/"
